@@ -5,7 +5,8 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 def organise_categories(category, file_path=None):
-    if category == '':
+    # Category must be text and not empty or just spaces
+    if not isinstance(category, str) or category.strip() == '':
         return False
 
     # Strip any spaces and make it all lowercase
@@ -21,16 +22,31 @@ def organise_categories(category, file_path=None):
     try:
         with open(path, 'r') as file:
             data = json.load(file)
+
+            # File must be an object with an assets list
+            if not isinstance(data, dict):
+                return False
             assets = data.get('assets')
+            if not isinstance(assets, list):
+                return False
+
             organised_assets = []
 
             for asset in assets:
-                asset_category = asset.get('category').replace(' ', '').lower()
+                # Skip anything that isn't a proper asset with a text category
+                if not isinstance(asset, dict):
+                    continue
+                asset_category = asset.get('category')
+                if not isinstance(asset_category, str):
+                    continue
+
+                asset_category = asset_category.replace(' ', '').lower()
                 if asset_category == category:
                     organised_assets.append(asset)
 
             return organised_assets
-    except FileNotFoundError:
+    # Missing file, or the path is a folder
+    except OSError:
         return False
     except JSONDecodeError:
         return False
