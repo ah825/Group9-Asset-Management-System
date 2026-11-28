@@ -51,4 +51,5 @@ def organise_categories(category, file_path=None):
     except JSONDecodeError:
         return False
 
-print(organise_categories('Electronics'))
+if __name__ == "__main__":
+    print(organise_categories('Electronics'))

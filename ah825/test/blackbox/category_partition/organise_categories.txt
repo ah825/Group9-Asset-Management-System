@@ -1,0 +1,34 @@
+#Category Partition Specification
+Function: organise_categories(category, file_path=None)
+
+#Category entered by the user
+Category Input:
+    Exact match.
+    Different capitalisation.
+    Extra spaces.
+    No matching category.
+    Empty string.[error]
+    Whitespace only.[error]
+    Not a string.[error]
+
+#Storage file
+Storage File:
+    Exists.[property FileExists]
+    Missing.[error]
+    Path is a directory.[error]
+
+#Contents of the storage file
+File Content:
+    Valid assets list.[if FileExists]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+#Individual asset records
+Asset Records:
+    All valid.[if FileExists]
+    Record is not a dictionary.[single]
+    Record has no category.[single]
+    Record category is not a string.[single]
