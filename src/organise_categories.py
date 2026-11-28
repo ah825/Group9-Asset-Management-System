@@ -12,6 +12,10 @@ def organise_categories(category, file_path=None):
     # Strip any spaces and make it all lowercase
     category = category.replace(' ', '').lower()
 
+    # File path must be text or a Path
+    if file_path is not None and not isinstance(file_path, (str, Path)):
+        return False
+
     # Project root folder so it can run anywhere
     if file_path is None:
         path = f"{PROJECT_ROOT}/data/assets.json"

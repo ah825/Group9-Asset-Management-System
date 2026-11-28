@@ -16,6 +16,7 @@ Storage File:
     Exists.[property FileExists]
     Missing.[error]
     Path is a directory.[error]
+    Path is not text.[error]
 
 #Contents of the storage file
 File Content:

@@ -135,6 +135,10 @@ class TestOrganiseCategoriesCategoryPartition(unittest.TestCase):
         result = organise_categories("Electronics", self.path)
         self.assertEqual(result, [LAPTOP])
 
+    # TC18, Storage File: Path is not text [error]
+    def test_path_not_text(self):
+        self.assertFalse(organise_categories("Electronics", {"assets.json"}))
+        self.assertFalse(organise_categories("Electronics", 42))
 
 if __name__ == "__main__":
     unittest.main()
