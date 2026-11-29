@@ -1,0 +1,19 @@
+#  This file was automatically generated using Pynguin.
+
+import sys
+import storage_adapter
+
+storage_adapter_ = sys.modules["storage_adapter"]
+
+
+def test_0():
+    var_0 = '1b}P{\\=0;"Gv~F{8o'
+    var_1 = storage_adapter_.random_add_asset(
+        asset_id="Dc~9",
+        name={-880.16, -1069.71},
+        category=var_0,
+        value=var_0,
+        status=var_0,
+        location=var_0,
+    )
+    assert var_1 is False

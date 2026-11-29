@@ -72,6 +72,13 @@ class TestSaveAssetBlackbox(unittest.TestCase):
 
             result = save_asset(new_asset, path)
 
+            self.assertFalse(result)
+
+            with path.open("r", encoding="utf-8") as file:
+                data = json.load(file)
+
+            self.assertEqual(data["assets"], [existing_asset])
+
 
     #TC4, Missing sotrage file
     def test_missing_storage_file(self):

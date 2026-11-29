@@ -1,3 +1,21 @@
 tslgenerator/
 .idea/
 __pycache__/
+
+# Python virtual environments
+.venv/
+.venv-pynguin/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Coverage files
+.coverage
+htmlcov/
+
+# Pynguin working files
+pynguin-sandbox/
+pynguin-report/
+init_failures.log
