@@ -305,5 +305,3 @@ def remove_asset(assetId, file_path=None):
                 temp_path.unlink(missing_ok=True)
             except OSError:
                 pass
-
-remove_asset(12)
