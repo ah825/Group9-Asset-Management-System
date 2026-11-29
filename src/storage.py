@@ -193,3 +193,51 @@ def add_asset():
 
     print("unable to save asset")
     return False
+
+
+
+
+def edit_asset(asset, file_path=None):
+    valid, error = validate_asset(asset)
+    if not valid:
+        return False
+
+    if file_path is None:
+        path = f'{PROJECT_ROOT}/data/assets.json'
+    else:
+        path = file_path
+
+    with open(path, 'r') as file:
+        assets = (json.load(file)).get('assets')
+
+        found_asset = False
+        for index, item in enumerate(assets):
+            if item['asset_id'] == asset['asset_id']:
+                assets[index] = asset
+                found_asset = True
+                break
+
+        if not found_asset:
+            return False
+
+    # Write to a temporary file path
+    with tempfile.NamedTemporaryFile(
+        mode='w',
+        dir=Path(path).parent,
+        delete=False
+    )as temp_file:
+        temp_path = Path(temp_file.name)
+        json.dump({'assets': assets}, temp_file, indent=4)
+
+    # Replace original file with temp file
+    os.replace(temp_path, path)
+    return True
+
+edit_asset({
+            "asset_id": 12,
+            "name": "MacBook",
+            "category": "Electronics",
+            "value": 1200,
+            "status": "Available",
+            "location": "Office"
+        })

@@ -10,9 +10,9 @@
         },
         {
             "asset_id": 12,
-            "name": "Dell Laptop",
+            "name": "MacBook",
             "category": "Electronics",
-            "value": 750.0,
+            "value": 1200,
             "status": "Available",
             "location": "Office"
         }
