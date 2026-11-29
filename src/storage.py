@@ -207,31 +207,48 @@ def edit_asset(asset, file_path=None):
     else:
         path = file_path
 
-    with open(path, 'r') as file:
-        assets = (json.load(file)).get('assets')
+    # Read the assets and replace the matching one
+    try:
+        with open(path, 'r') as file:
+            assets = (json.load(file)).get('assets')
 
-        found_asset = False
-        for index, item in enumerate(assets):
-            if item['asset_id'] == asset['asset_id']:
-                assets[index] = asset
-                found_asset = True
-                break
+            found_asset = False
+            for index, item in enumerate(assets):
+                if item['asset_id'] == asset['asset_id']:
+                    assets[index] = asset
+                    found_asset = True
+                    break
 
-        if not found_asset:
-            return False
+            if not found_asset:
+                return False
+    # Missing file, folder path, invalid JSON, or wrong file/record structure
+    except (OSError, json.decoder.JSONDecodeError, AttributeError, TypeError, KeyError):
+        return False
 
-    # Write to a temporary file path
-    with tempfile.NamedTemporaryFile(
-        mode='w',
-        dir=Path(path).parent,
-        delete=False
-    )as temp_file:
-        temp_path = Path(temp_file.name)
-        json.dump({'assets': assets}, temp_file, indent=4)
+    temp_path = None
 
-    # Replace original file with temp file
-    os.replace(temp_path, path)
-    return True
+    # Write to a temporary file path, then replace the original file with it
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode='w',
+            dir=Path(path).parent,
+            delete=False
+        ) as temp_file:
+            temp_path = Path(temp_file.name)
+            json.dump({'assets': assets}, temp_file, indent=4)
+
+        os.replace(temp_path, path)
+        return True
+    # Writing failed
+    except (OSError, TypeError, ValueError):
+        return False
+    # Remove the temp file if it was left behind
+    finally:
+        if temp_path is not None:
+            try:
+                temp_path.unlink(missing_ok=True)
+            except OSError:
+                pass
 
 edit_asset({
             "asset_id": 12,
