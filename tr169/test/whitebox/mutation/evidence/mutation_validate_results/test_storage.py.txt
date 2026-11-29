@@ -1,0 +1,5480 @@
+#  This file was automatically generated using Pynguin.
+
+import sys
+import src.storage
+
+storage_ = sys.modules["src.storage"]
+
+
+def test_0():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_2():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_3():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_4():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+
+
+def test_5():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_6():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_7():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_8():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_9():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_10():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_11():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_12():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_13():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_14():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_15():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_16():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_17():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_18():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_19():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_20():
+    storage_.validate_asset(asset=None)
+
+
+def test_21():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_22():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_23():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_24():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_25():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_26():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+
+
+def test_27():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_28():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_29():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_30():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_31():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_32():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_33():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_2 = list
+    storage_.validate_asset(asset=var_2)
+
+
+def test_34():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_35():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_36():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_37():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_38():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_39():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_40():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_41():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_42():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_43():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+
+
+def test_44():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_45():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_46():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_47():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_48():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_49():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_50():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_51():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_52():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_53():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_54():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_55():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_56():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_57():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_58():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_59():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_60():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_61():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_62():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+
+
+def test_63():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_64():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_65():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_66():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_67():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_68():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_69():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_70():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_71():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_72():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_73():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_74():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_75():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_76():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_77():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_78():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_79():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_80():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_81():
+    storage_.validate_asset(asset=())
+
+
+def test_82():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_83():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_84():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_85():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_86():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_87():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_88():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_89():
+    storage_.validate_asset(asset=2972.47)
+
+
+def test_90():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_91():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_92():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_93():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_94():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_95():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_96():
+    storage_.validate_asset(asset=complex(-3003.3406091, 1957.0))
+
+
+def test_97():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_98():
+    storage_.validate_asset(asset=[])
+
+
+def test_99():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_100():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-3003.3406091, 1957.0))
+
+
+def test_101():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_102():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_103():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_104():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_105():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_106():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_107():
+    storage_.validate_asset(asset=complex(-3003.3406091, 1957.0))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_108():
+    storage_.validate_asset(asset=complex(-3003.3406091, 1957.0))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_109():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_110():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_111():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_112():
+    storage_.validate_asset(asset=complex(-3003.3406091, 1957.0))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_113():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_114():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_115():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_116():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_117():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_118():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_119():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_120():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_121():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_122():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_123():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_124():
+    storage_.validate_asset(asset=complex(-3003.3406091, 1957.0))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_125():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_126():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_127():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_128():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_129():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_130():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_131():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_132():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_133():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_134():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_135():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_136():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_137():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_138():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_139():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_140():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_141():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_142():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_2 = list
+    storage_.validate_asset(asset=var_2)
+
+
+def test_143():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_144():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_145():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=[])
+
+
+def test_146():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_147():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_148():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_149():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_150():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_151():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_152():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_153():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_154():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_155():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_156():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_157():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_158():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_159():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_160():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_161():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_162():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_163():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_164():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_165():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_166():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_167():
+    storage_.validate_asset(asset=[])
+
+
+def test_168():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_169():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_170():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_171():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_172():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_173():
+    storage_.validate_asset(asset=[])
+
+
+def test_174():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_175():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_176():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_177():
+    storage_.validate_asset(asset=-1999)
+
+
+def test_178():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_179():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_180():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_181():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_182():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_183():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_184():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_185():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_186():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_187():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_188():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_189():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_190():
+    storage_.validate_asset(asset=b"J\x9f\xb03n\x00\xde\xb5\x9d:g\x9d\xf1")
+
+
+def test_191():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_192():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_193():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_194():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_195():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_196():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_197():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_198():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_199():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_200():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_201():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_202():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_203():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_204():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_205():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_206():
+    storage_.validate_asset(asset=[])
+
+
+def test_207():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_208():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_209():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_210():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_211():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_212():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_213():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_214():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_215():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_216():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_217():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_218():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_219():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_220():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_221():
+    var_0 = lambda *args, **kwargs: "asset_id name name name"
+    storage_.validate_asset(asset=var_0)
+
+
+def test_222():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+
+
+def test_223():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_224():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_225():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_226():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_227():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_228():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_229():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_230():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_231():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_232():
+    storage_.validate_asset(asset=[])
+
+
+def test_233():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_234():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_235():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_236():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_237():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_238():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_239():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_240():
+    storage_.validate_asset(asset=b"J\x9f\xb03n\x00\xde\xb5\x9d:g\x9d\xf1")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_241():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_242():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_243():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_244():
+    storage_.validate_asset(asset=[])
+
+
+def test_245():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_246():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_247():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_248():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_249():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_250():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+
+
+def test_251():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_252():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_253():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_254():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_255():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_256():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_257():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_258():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_259():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_260():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_261():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_262():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_263():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_264():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_265():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_266():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_267():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_268():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_269():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_270():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_271():
+    var_0 = storage_.validate_asset
+    storage_.validate_asset(asset=var_0)
+
+
+def test_272():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_273():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_274():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_275():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+
+
+def test_276():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_277():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_278():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+
+
+def test_279():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_280():
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+
+
+def test_281():
+    storage_.validate_asset(asset=())
+
+
+def test_282():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_283():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_284():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_285():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_286():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_287():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+
+
+def test_288():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_289():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_290():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_291():
+    storage_.validate_asset(asset=[])
+
+
+def test_292():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_293():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_294():
+    storage_.validate_asset(asset=1415.12)
+
+
+def test_295():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_296():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_297():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_298():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_299():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_300():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_301():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_302():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_303():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_304():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_305():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_306():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_307():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+
+
+def test_308():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_309():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_310():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_311():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_312():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_313():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_314():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_315():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_316():
+    storage_.validate_asset(asset=1415.12)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_317():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_318():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_319():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_320():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_321():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_322():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_323():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_324():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_325():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_326():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+
+
+def test_327():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_328():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_329():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_330():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_331():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_332():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_333():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_334():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_335():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_336():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_337():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_338():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_339():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_340():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_341():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_342():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_343():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_344():
+    var_0 = object
+    storage_.validate_asset(asset=var_0)
+
+
+def test_345():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_346():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+
+
+def test_347():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+
+
+def test_348():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_349():
+    storage_.validate_asset(asset=(True,))
+
+
+def test_350():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_351():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_352():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=2972.47)
+
+
+def test_353():
+    var_0 = list
+    storage_.validate_asset(asset=var_0)
+
+
+def test_354():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_355():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_356():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_357():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_358():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_359():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_360():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_361():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_362():
+    storage_.validate_asset(asset=b"\x94a\xaa\xb5")
+
+
+def test_363():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_364():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_365():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_366():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+
+
+def test_367():
+    storage_.validate_asset(asset=[])
+
+
+def test_368():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_369():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_370():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_371():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_372():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_373():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_374():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+
+
+def test_375():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_376():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_377():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_378():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_379():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_380():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_381():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_382():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+
+
+def test_383():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_384():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_385():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_386():
+    storage_.validate_asset(asset=[])
+
+
+def test_387():
+    var_0 = object
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_388():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+
+
+def test_389():
+    var_0 = lambda *args, **kwargs: [2, 0, 0]
+    storage_.validate_asset(asset=var_0)
+
+
+def test_390():
+    storage_.validate_asset(asset=b"J\x9f\xb03n\x00\xde\xb5\x9d:g\x9d\xf1")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_391():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_392():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_393():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_394():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_395():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_396():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_397():
+    var_0 = set
+    storage_.validate_asset(asset=var_0)
+
+
+def test_398():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_399():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_400():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_401():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_402():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_403():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_404():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_405():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_406():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_407():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_408():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_409():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_410():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_411():
+    storage_.validate_asset(asset={"value": -645.04, "category": 113.03})
+
+
+def test_412():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_413():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_414():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_415():
+    storage_.validate_asset(asset=set())
+
+
+def test_416():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_417():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_418():
+    var_0 = storage_.validate_asset
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_419():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_420():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_421():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_422():
+    storage_.validate_asset(asset=complex(1664.0203272, 1912.4))
+
+
+def test_423():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_424():
+    var_0 = list
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_425():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_426():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_427():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_428():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_429():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_430():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_431():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_432():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_433():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_434():
+    storage_.validate_asset(asset=b"J\x9f\xb03n\x00\xde\xb5\x9d:g\x9d\xf1")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_435():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_436():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_437():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_438():
+    var_0 = storage_.validate_asset
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_439():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_440():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_441():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_442():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_443():
+    storage_.validate_asset(asset=[])
+
+
+def test_444():
+    storage_.validate_asset(asset=0)
+
+
+def test_445():
+    storage_.validate_asset(asset=2972.47)
+
+
+def test_446():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_447():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_448():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_449():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_450():
+    storage_.validate_asset(asset=(0,))
+
+
+def test_451():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+
+
+def test_452():
+    storage_.validate_asset(asset=["<x2x|K\x0bnG", True, 1180.38])
+
+
+def test_453():
+    storage_.validate_asset(asset=[])
+
+
+def test_454():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_455():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_456():
+    storage_.validate_asset(asset=b"\x94a\xaa\xb5")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_457():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_458():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_459():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_460():
+    var_0 = lambda *args, **kwargs: "asset_id name name name"
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_461():
+    var_0 = storage_.validate_asset
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_462():
+    storage_.validate_asset(asset=[])
+
+
+def test_463():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_464():
+    storage_.validate_asset(asset=complex(1664.0203272, 1912.4))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_465():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_466():
+    storage_.validate_asset(asset=213)
+
+
+def test_467():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_468():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_469():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_470():
+    storage_.validate_asset(asset=1415.12)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_471():
+    var_0 = storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+    storage_.validate_asset(asset=var_0)
+
+
+def test_472():
+    storage_.validate_asset(asset="jO][Cjhoj/oP")
+
+
+def test_473():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_474():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_475():
+    storage_.validate_asset(asset=[])
+
+
+def test_476():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_477():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=[])
+
+
+def test_478():
+    storage_.validate_asset(asset=(0,))
+
+
+def test_479():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_480():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_481():
+    var_0 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_0)
+
+
+def test_482():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_483():
+    var_0 = storage_.validate_asset
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_484():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_485():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_486():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_487():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_488():
+    var_0 = set
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_489():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+
+
+def test_490():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_491():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_492():
+    storage_.validate_asset(asset=(True,))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_493():
+    var_0 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_494():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_495():
+    var_0 = lambda *args, **kwargs: [2, 0, 0]
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_496():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_497():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_498():
+    storage_.validate_asset(asset=b"J\x9f\xb03n\x00\xde\xb5\x9d:g\x9d\xf1")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_499():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_500():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_501():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_502():
+    var_0 = storage_.validate_asset
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_503():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_504():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_505():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_506():
+    var_0 = object
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_507():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_508():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_509():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+
+
+def test_510():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_511():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_512():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_513():
+    var_0 = lambda *args, **kwargs: "asset_id name name name"
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_514():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_515():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_516():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_517():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_518():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_519():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_520():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_521():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_522():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_523():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_524():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_525():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_526():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_527():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_528():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_529():
+    storage_.validate_asset(asset={"L|.RH`('8&"})
+
+
+def test_530():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_531():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_532():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_533():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_534():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_535():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_536():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_537():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_538():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_539():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_540():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_541():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_542():
+    storage_.validate_asset(asset={"L|.RH`('8&"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_543():
+    storage_.validate_asset(asset=[])
+
+
+def test_544():
+    storage_.validate_asset(asset={"L|.RH`('8&"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_545():
+    storage_.validate_asset(asset=["<x2x|K\x0bnG", True, 1180.38])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_546():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_547():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_548():
+    storage_.validate_asset(asset=complex(-1478.4747, 1655.0))
+
+
+def test_549():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_550():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_551():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_552():
+    storage_.validate_asset(asset=b"\x94a\xaa\xb5")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_553():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_554():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_555():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_556():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_557():
+    storage_.validate_asset(asset=(True,))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_558():
+    storage_.validate_asset(asset=complex(-1478.4747, 1655.0))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_559():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_560():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_561():
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+    var_1 = bool
+    storage_.validate_asset(asset=var_1)
+
+
+def test_562():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_563():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_564():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_565():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_566():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_567():
+    storage_.validate_asset(asset={"category": True, "status": 306})
+
+
+def test_568():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_569():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_570():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_571():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_572():
+    storage_.validate_asset(asset=b"m\xb3\x03\x1c\x80\x7fG\x8d\xc9")
+
+
+def test_573():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_574():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_575():
+    storage_.validate_asset(asset=b"\x94a\xaa\xb5")
+
+
+def test_576():
+    storage_.validate_asset(asset={"L|.RH`('8&"})
+
+
+def test_577():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_578():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_579():
+    storage_.validate_asset(asset=0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_580():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_581():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_582():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_583():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_584():
+    var_0 = list
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_585():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_586():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_587():
+    storage_.validate_asset(asset="jO][Cjhoj/oP")
+
+
+def test_588():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_589():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_590():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_591():
+    storage_.validate_asset(asset=(0,))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_592():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_593():
+    storage_.validate_asset(asset=b"\x94a\xaa\xb5")
+
+
+def test_594():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_595():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_596():
+    storage_.validate_asset(asset=b"\x94a\xaa\xb5")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_597():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_598():
+    var_0 = object
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_599():
+    storage_.validate_asset(asset={"L|.RH`('8&"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_600():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_601():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_602():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_603():
+    storage_.validate_asset(asset={"L|.RH`('8&"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_604():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_605():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_606():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_607():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_608():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_609():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_610():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_611():
+    storage_.validate_asset(asset=b"\x94a\xaa\xb5")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_612():
+    var_0 = object
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_613():
+    storage_.validate_asset(asset=b"\x94a\xaa\xb5")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_614():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+
+
+def test_615():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_616():
+    var_0 = storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+    storage_.validate_asset(asset=var_0)
+
+
+def test_617():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_618():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_619():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_620():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_621():
+    storage_.validate_asset(asset="9sC")
+
+
+def test_622():
+    storage_.validate_asset(asset=complex(1664.0203272, 1912.4))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_623():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_624():
+    storage_.validate_asset(asset=b"\x94a\xaa\xb5")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_625():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_626():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_627():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_628():
+    storage_.validate_asset(asset=True)
+
+
+def test_629():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_630():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_631():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_632():
+    storage_.validate_asset(asset=complex(-3003.3406091, 1957.0))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_633():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_634():
+    var_0 = lambda *args, **kwargs: "asset_id name name name"
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_635():
+    var_0 = lambda *args, **kwargs: [2, 0, 0]
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_636():
+    storage_.validate_asset(asset=[])
+
+
+def test_637():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_638():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_639():
+    storage_.validate_asset(asset="9sC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_640():
+    storage_.validate_asset(asset=1281.16)
+
+
+def test_641():
+    storage_.validate_asset(asset={})
+
+
+def test_642():
+    storage_.validate_asset(asset=b"$\x89\xd1{L\xd5\x06\x1c\x8f<n\x97\xa1\xd3h\x92\r")
+
+
+def test_643():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+
+
+def test_644():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_645():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_646():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_647():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_648():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_649():
+    storage_.validate_asset(asset=[])
+
+
+def test_650():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_651():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_652():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_653():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_654():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_655():
+    storage_.validate_asset(asset=(0,))
+
+
+def test_656():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_657():
+    var_0 = list
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_658():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_659():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_660():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_661():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_662():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={})
+
+
+def test_663():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_664():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_665():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_666():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_667():
+    storage_.validate_asset(asset=True)
+
+
+def test_668():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+
+
+def test_669():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_670():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_671():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_672():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_673():
+    var_0 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_0)
+
+
+def test_674():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_675():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_676():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_677():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_678():
+    storage_.validate_asset(asset="9sC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_679():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_680():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_681():
+    storage_.validate_asset(asset=[])
+
+
+def test_682():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_683():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_684():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_685():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_686():
+    storage_.validate_asset(asset="9sC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_687():
+    var_0 = abs
+    storage_.validate_asset(asset=var_0)
+
+
+def test_688():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+
+
+def test_689():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_690():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_691():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_692():
+    storage_.validate_asset(asset={"value": -645.04, "category": 113.03})
+    var_2 = list
+    storage_.validate_asset(asset=var_2)
+
+
+def test_693():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_694():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_695():
+    storage_.validate_asset(asset=(0,))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_696():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_697():
+    storage_.validate_asset(asset=b"\xbf \x8b\xb6y\xde")
+
+
+def test_698():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_699():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_700():
+    var_0 = lambda *args, **kwargs: -533
+    storage_.validate_asset(asset=var_0)
+
+
+def test_701():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_702():
+    storage_.validate_asset(asset=complex(-1352.8, -3515.580898))
+
+
+def test_703():
+    var_0 = lambda *args, **kwargs: "asset_id name name name"
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_704():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_705():
+    var_1 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_1)
+
+
+def test_706():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_707():
+    storage_.validate_asset(asset=b"$\x89\xd1{L\xd5\x06\x1c\x8f<n\x97\xa1\xd3h\x92\r")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_708():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_709():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_710():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_711():
+    var_0 = lambda *args, **kwargs: "O"
+    storage_.validate_asset(asset=var_0)
+
+
+def test_712():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_713():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_714():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_715():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_716():
+    storage_.validate_asset(asset=complex(1664.0203272, 1912.4))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_717():
+    storage_.validate_asset(asset=(0,))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_718():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_719():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"category": True, "status": 306})
+
+
+def test_720():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_721():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_722():
+    var_0 = storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+    storage_.validate_asset(asset=var_0)
+
+
+def test_723():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_724():
+    storage_.validate_asset(asset="jO][Cjhoj/oP")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_725():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_726():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_727():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_728():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_729():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_730():
+    var_0 = lambda *args, **kwargs: False
+    storage_.validate_asset(asset=var_0)
+
+
+def test_731():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+
+
+def test_732():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_733():
+    storage_.validate_asset(asset=b"m\xb3\x03\x1c\x80\x7fG\x8d\xc9")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_734():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_735():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_736():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_737():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_738():
+    storage_.validate_asset(asset=complex(2476.3135786, 1305.6703))
+
+
+def test_739():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_740():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_741():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_742():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_743():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_744():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_745():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_746():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_747():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_748():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_749():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_750():
+    storage_.validate_asset(asset=(0,))
+
+
+def test_751():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_752():
+    var_0 = object
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_753():
+    storage_.validate_asset(asset=complex(1664.0203272, 1912.4))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_754():
+    storage_.validate_asset(asset=True)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_755():
+    storage_.validate_asset(asset=["<x2x|K\x0bnG", True, 1180.38])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_756():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_757():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_758():
+    storage_.validate_asset(asset=[])
+
+
+def test_759():
+    storage_.validate_asset(asset=complex(-1352.8, -3515.580898))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_760():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_761():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_762():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_763():
+    storage_.validate_asset(asset=complex(-1478.4747, 1655.0))
+
+
+def test_764():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_765():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_766():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_767():
+    storage_.validate_asset(asset=(0,))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_768():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_769():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_770():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_771():
+    storage_.validate_asset(asset=complex(-1352.8, -3515.580898))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_772():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+
+
+def test_773():
+    storage_.validate_asset(asset=())
+
+
+def test_774():
+    storage_.validate_asset(asset=-2711.3)
+
+
+def test_775():
+    var_0 = dict
+    storage_.validate_asset(asset=var_0)
+
+
+def test_776():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_777():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_2 = list
+    storage_.validate_asset(asset=var_2)
+
+
+def test_778():
+    storage_.validate_asset(asset=True)
+
+
+def test_779():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+
+
+def test_780():
+    var_1 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_1)
+
+
+def test_781():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_782():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_783():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_784():
+    storage_.validate_asset(asset=complex(1432.005, 1221.35))
+
+
+def test_785():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_786():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_787():
+    storage_.validate_asset(asset=1102.88)
+
+
+def test_788():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_789():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_790():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_791():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_792():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_793():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_794():
+    storage_.validate_asset(asset=set())
+
+
+def test_795():
+    var_0 = lambda *args, **kwargs: True
+    storage_.validate_asset(asset=var_0)
+
+
+def test_796():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_797():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_798():
+    storage_.validate_asset(asset=[-1255.24, "9gQ+[IcTTvYM"])
+
+
+def test_799():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_800():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_801():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_802():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_803():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_804():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_805():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_806():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_807():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_808():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+
+
+def test_809():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_810():
+    storage_.validate_asset(asset={})
+
+
+def test_811():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_812():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_813():
+    storage_.validate_asset(asset=[])
+
+
+def test_814():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_815():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_816():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_817():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_818():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_819():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_820():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_821():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_822():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_823():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_824():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_825():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_826():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_827():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=None)
+
+
+def test_828():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_829():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_830():
+    storage_.validate_asset(asset="statuslocation")
+
+
+def test_831():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_832():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_833():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_834():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_835():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_836():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_837():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_838():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=None)
+
+
+def test_839():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_840():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_841():
+    storage_.validate_asset(asset=())
+
+
+def test_842():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_843():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_844():
+    storage_.validate_asset(asset=complex(-3003.3406091, 1957.0))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_845():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_846():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_847():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_848():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_849():
+    storage_.validate_asset(asset=(3, True, -3204))
+
+
+def test_850():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_851():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_852():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_853():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_854():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_855():
+    storage_.validate_asset(asset={"H|`:<3S\n?~", -1014})
+
+
+def test_856():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_857():
+    storage_.validate_asset(asset=None)
+
+
+def test_858():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_859():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_860():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_861():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_862():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_863():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_864():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_865():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_866():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_867():
+    storage_.validate_asset(asset={"location": False, "asset_id": -4225.67})
+
+
+def test_868():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_869():
+    storage_.validate_asset(asset=[])
+
+
+def test_870():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_871():
+    storage_.validate_asset(asset=b"J\x9f\xb03n\x00\xde\xb5\x9d:g\x9d\xf1")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_872():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_873():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_874():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_875():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+
+
+def test_876():
+    var_0 = lambda *args, **kwargs: "asset_id name name name"
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_877():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_878():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_879():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_880():
+    storage_.validate_asset(asset=1415.12)
+
+
+def test_881():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_882():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_883():
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+    var_1 = lambda *args, **kwargs: False
+    storage_.validate_asset(asset=var_1)
+
+
+def test_884():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_885():
+    storage_.validate_asset(asset=b"J\x9f\xb03n\x00\xde\xb5\x9d:g\x9d\xf1")
+
+
+def test_886():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_887():
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_888():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_889():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_890():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_2 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_2)
+
+
+def test_891():
+    storage_.validate_asset(asset=[2828])
+
+
+def test_892():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_893():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_894():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_895():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_896():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_897():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_898():
+    storage_.validate_asset(asset=complex(-3003.3406091, 1957.0))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_899():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_900():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_901():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_902():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_903():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_904():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_905():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_906():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_907():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_908():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_909():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_910():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_911():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_912():
+    storage_.validate_asset(asset=b"H\xdf\xc1\xac\xe82\x98\x15\t\x12\xcaC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_913():
+    storage_.validate_asset(asset=(True,))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_914():
+    storage_.validate_asset(asset=1809)
+
+
+def test_915():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_916():
+    storage_.validate_asset(asset="status:Invalid asset input:Invalid asset input")
+
+
+def test_917():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_918():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_919():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_920():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_921():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_922():
+    var_0 = hash
+    storage_.validate_asset(asset=var_0)
+
+
+def test_923():
+    storage_.validate_asset(asset=b"J\x9f\xb03n\x00\xde\xb5\x9d:g\x9d\xf1")
+
+
+def test_924():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_925():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_926():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_927():
+    storage_.validate_asset(asset=1415.12)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_928():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_929():
+    var_0 = lambda *args, **kwargs: [2, 0, 0]
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+
+
+def test_930():
+    var_0 = object
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_931():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_932():
+    storage_.validate_asset(asset=[])
+
+
+def test_933():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+
+
+def test_934():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_935():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_936():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=None)
+
+
+def test_937():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_938():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+
+
+def test_939():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_940():
+    storage_.validate_asset(asset=b"F\x0e\xc0\x9b\xa2\x80\x95\xc7\xady\x85")
+
+
+def test_941():
+    var_0 = bool
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_942():
+    var_0 = lambda *args, **kwargs: [2, 0, 0]
+    storage_.validate_asset(asset=var_0)
+
+
+def test_943():
+    storage_.validate_asset(asset={"value": -645.04, "category": 113.03})
+    storage_.validate_asset(asset=None)
+
+
+def test_944():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_945():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_946():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_947():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_948():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+
+
+def test_949():
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+    storage_.validate_asset(asset=2972.47)
+
+
+def test_950():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_951():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_952():
+    var_0 = object
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_953():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_954():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_955():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_956():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_957():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_958():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_959():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_960():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_961():
+    storage_.validate_asset(asset=213)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_962():
+    var_0 = lambda *args, **kwargs: "asset_id name name name"
+    storage_.validate_asset(asset=var_0)
+
+
+def test_963():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_964():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_965():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_966():
+    storage_.validate_asset(asset=())
+
+
+def test_967():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_968():
+    storage_.validate_asset(asset="")
+
+
+def test_969():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_970():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_971():
+    storage_.validate_asset(asset=complex(-1478.4747, 1655.0))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_972():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+
+
+def test_973():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_974():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_975():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_976():
+    var_0 = lambda *args, **kwargs: '\x0b\x0bx1"xc*jaL}'
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_977():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_978():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_979():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_980():
+    storage_.validate_asset(asset=True)
+
+
+def test_981():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_982():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_983():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_984():
+    storage_.validate_asset(asset=[1690.86, "Invalid asset input:status"])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_985():
+    storage_.validate_asset(asset=-4895)
+
+
+def test_986():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_987():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_988():
+    storage_.validate_asset(asset=[])
+
+
+def test_989():
+    var_0 = lambda *args, **kwargs: [2, 0, 0]
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_990():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_991():
+    storage_.validate_asset(asset=-1999)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_992():
+    storage_.validate_asset(asset=[])
+
+
+def test_993():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_994():
+    storage_.validate_asset(
+        asset={
+            "value": -1521.0,
+            "category": "rW|4sf_KFz->PFpXjbp",
+            "location": "k'TasnW",
+        }
+    )
+
+
+def test_995():
+    storage_.validate_asset(asset=b"\xd5\xfb\x1d\t\x9b\x051\xf6\xf8/\xb7\x1f")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_996():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_997():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_998():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_999():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_1000():
+    storage_.validate_asset(asset=b"$\x89\xd1{L\xd5\x06\x1c\x8f<n\x97\xa1\xd3h\x92\r")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1001():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1002():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_1003():
+    storage_.validate_asset(asset=(0,))
+
+
+def test_1004():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1005():
+    storage_.validate_asset(asset="9sC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1006():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=complex(-5067.4381314, 168.84634))
+
+
+def test_1007():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1008():
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+    storage_.validate_asset(asset=None)
+
+
+def test_1009():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_1010():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_1011():
+    storage_.validate_asset(
+        asset={
+            "Invalid asset input": 3604.84,
+            "Invalid asset input": "c.0u-e8",
+            "location": 0,
+        }
+    )
+    storage_.validate_asset(asset=0)
+
+
+def test_1012():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1013():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_1014():
+    storage_.validate_asset(asset="asset_id:name:category")
+
+
+def test_1015():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_1016():
+    storage_.validate_asset(asset="9sC")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1017():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = lambda *args, **kwargs: []
+    storage_.validate_asset(asset=var_1)
+
+
+def test_1018():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_1019():
+    storage_.validate_asset(asset={"L|.RH`('8&"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1020():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_1021():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1022():
+    storage_.validate_asset(asset=False)
+
+
+def test_1023():
+    storage_.validate_asset(asset=complex(2388.34, -972.24092))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1024():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_1025():
+    storage_.validate_asset(asset=())
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1026():
+    var_0 = list
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1027():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_1028():
+    var_0 = lambda *args, **kwargs: [2, 0, 0]
+    storage_.validate_asset(asset=var_0)
+    storage_.validate_asset(
+        asset={
+            "location": "categoryasset_idlocation",
+            "value": "CPZD(tPb\tH5Q~Y&\n3",
+            "status": True,
+        }
+    )
+
+
+def test_1029():
+    storage_.validate_asset(asset={"L|.RH`('8&"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1030():
+    storage_.validate_asset(asset=(0,))
+
+
+def test_1031():
+    storage_.validate_asset(asset=())
+
+
+def test_1032():
+    storage_.validate_asset(asset=(True,))
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1033():
+    var_0 = storage_.validate_asset(asset={"value": True, "status": 0})
+    storage_.validate_asset(asset=var_0)
+
+
+def test_1034():
+    storage_.validate_asset(asset={-1096.76, True, "Ia"})
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1035():
+    storage_.validate_asset(asset={"value": True, "status": 0})
+    var_1 = list
+    storage_.validate_asset(asset=var_1)
+
+
+def test_1036():
+    storage_.validate_asset(asset=[])
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1037():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1038():
+    storage_.validate_asset(asset=(True,))
+
+
+def test_1039():
+    storage_.validate_asset(asset=None)
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1040():
+    storage_.validate_asset(asset={-4695.86})
+
+
+def test_1041():
+    storage_.validate_asset(asset="jO][Cjhoj/oP")
+    storage_.validate_asset(asset={"value": True, "status": 0})
+
+
+def test_1042():
+    storage_.validate_asset(asset=2972.47)
+    storage_.validate_asset(asset={"value": True, "status": 0})
