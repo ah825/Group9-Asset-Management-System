@@ -1,0 +1,41 @@
+#Category Partition Specification
+Function: remove_asset(assetId, file_path=None)
+
+#Asset ID passed in
+Asset ID:
+    Positive integer.
+    Zero or negative.[error]
+    Boolean.[error]
+    Not an integer.[error]
+
+#Whether the ID is in the file
+Asset Exists:
+    In file.[property Found]
+    Not in file.[error]
+
+#Where the matching asset is in the list
+Asset Position:
+    Only asset.[if Found][single]
+    First of many.[if Found]
+    Not first.[if Found]
+
+#Storage file
+Storage File:
+    Exists.[property FileExists]
+    Missing.[error]
+    Path is a directory.[error]
+
+#Contents of the storage file
+File Content:
+    Valid assets list.[if FileExists]
+    Invalid JSON.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+    Record is not a dictionary.[error]
+    Record has no asset_id.[error]
+
+#Writing the updated file
+Write Operation:
+    Successful.
+    Filesystem error.[error]
