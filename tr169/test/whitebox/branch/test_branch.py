@@ -1,0 +1,3 @@
+from tr169.test.blackbox.category_partition.test_storage_blackbox import TestStorageBlackbox
+from tr169.test.blackbox.category_partition.test_save_asset_blackbox import TestSaveAssetBlackbox
+from tr169.test.blackbox.category_partition.test_add_asset_blackbox import test_add_asset_blackbox
