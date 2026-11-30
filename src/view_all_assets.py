@@ -2,6 +2,7 @@ import json
 import math
 from pathlib import Path
 
+from src.filter_assets import filter_assets_menu
 from src.organise_categories import organise_categories
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -107,6 +108,7 @@ def view_all_assets_menu(file_path=None):
 
         print("\n1. Sort assets")
         print("2. View by category")
+        print("3. Filter assets")
         choice = input("Choose an option (or press Enter to go back): ").strip()
 
         if choice == "":
@@ -148,6 +150,9 @@ def view_all_assets_menu(file_path=None):
                 category = options[int(pick) - 1]
             else:
                 print("Invalid option")
+
+        elif choice == "3":
+            filter_assets_menu(file_path)
 
         else:
             print("Invalid option")
