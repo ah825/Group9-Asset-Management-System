@@ -1,0 +1,46 @@
+Function: filter_assets_menu(file_path=None)
+
+Menu Choice:
+    Enter to go back.
+    Filter by category.
+    Filter by status.[single]
+    Filter by location.[single]
+    Filter by value range.
+    Clear filters.[single]
+    Invalid option.[error]
+
+Existing Values:
+    Some values.
+    No values.[single]
+    Same value with different capitals.[single]
+
+Value Pick:
+    Valid number.
+    Blank (remove filter).[single]
+    Number out of range.[error]
+    Not a number.[error]
+
+Minimum And Maximum Text:
+    Both given.
+    Minimum blank.[single]
+    Maximum blank.[single]
+    Both blank.[single]
+    Not a number.[error]
+    Negative number.[error]
+    Infinity or NaN.[error]
+    Minimum more than maximum.[error]
+
+Filters Used:
+    One filter.
+    More than one filter.[single]
+
+Storage File:
+    Valid file.[property FileOk]
+    Default path (not given).[single]
+    Missing or broken.[error]
+
+Results:
+    Some matches.[if FileOk]
+    No matches.[single]
+    Value is not a number.[single]
+    Missing fields.[single]
