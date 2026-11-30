@@ -1,0 +1,58 @@
+Function: filter_assets(category=None, status=None, location=None, min_value=None, max_value=None, file_path=None)
+
+Category Filter:
+    Not given.
+    Exact match.
+    Different capitalisation.[single]
+    Extra spaces.[single]
+    No matching category.[single]
+    Empty string.[error]
+    Whitespace only.[error]
+    Not a string.[error]
+
+Status Filter:
+    Not given.
+    Matching status.
+    No matching status.[single]
+    Empty string.[error]
+    Not a string.[error]
+
+Location Filter:
+    Not given.
+    Matching location.[single]
+    No matching location.[single]
+    Empty string.[error]
+    Not a string.[error]
+
+Value Range:
+    Not given.
+    Minimum and maximum.
+    Minimum only.[single]
+    Maximum only.[single]
+    Minimum equals maximum.[single]
+    Minimum more than maximum.[error]
+    Negative value.[error]
+    Not a number.[error]
+    Boolean value.[error]
+    Infinity or NaN.[error]
+
+Storage File:
+    Given path exists.[property FileExists]
+    Default path (not given).[single]
+    Missing.[error]
+    Path is a directory.[error]
+    Path is not text or a Path.[error]
+
+File Content:
+    Valid assets list.[if FileExists]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+Asset Records:
+    All valid.[if FileExists]
+    Record is not a dictionary.[single]
+    Record text field is not a string.[single]
+    Record value is not a number.[single]
