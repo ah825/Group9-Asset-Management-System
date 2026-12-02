@@ -1,0 +1,25 @@
+Input Type:
+    Valid list. [property ValidList]
+    Invalid input type. [error]
+
+List Size:
+    Empty list. [if ValidList] [single]
+    Single asset. [if ValidList] [property HasAssets]
+    Multiple assets. [if ValidList] [property HasAssets]
+
+Asset Structure:
+    Valid dictionary with value. [if HasAssets] [property ValidAsset]
+    Not a dictionary. [if HasAssets] [error]
+    Missing value field. [if HasAssets] [error]
+
+Value Type:
+    Integer. [if ValidAsset] [property IntegerValue]
+    Float. [if ValidAsset] [property FloatValue]
+    Invalid value type. [if ValidAsset] [error]
+
+Value Validity:
+    Positive value. [if ValidAsset]
+    Zero value. [if ValidAsset]
+    Negative value. [if ValidAsset] [error]
+    Infinite value. [if FloatValue] [error]
+    NaN value. [if FloatValue] [error]

@@ -1,5 +1,5 @@
-from storage import init_storage
-from storage import init_storage, save_asset
+from src.storage import init_storage
+from src.storage import init_storage, save_asset
 from src.storage import validate_asset
 from src.storage import add_asset
 
