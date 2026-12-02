@@ -1,0 +1,47 @@
+# Function: search_assets(query, search_by="name", file_path=None)
+
+Search Field:
+    Name.[property Name]
+    Asset id.[property Id]
+    Not given.[single]
+    Not a known field.[error]
+    Not a string.[error]
+
+Query:
+    Part of a name.[if Name]
+    Whole name.[if Name]
+    Different capitals and spaces.[if Name][single]
+    Positive whole number.[if Id]
+    Zero.[error]
+    Negative number.[error]
+    Not a whole number.[error]
+    Blank.[error]
+    Not a string.[error]
+
+Storage File:
+    Given path exists.[property FileExists]
+    Default path (not given).[single]
+    Missing.[error]
+    Path is a directory.[error]
+    Path is not text or a Path.[error]
+
+File Content:
+    Valid assets list.[if FileExists]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    Not UTF-8 text.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+Asset Records:
+    All valid.[if FileExists]
+    Record is not a dictionary.[single]
+    Search field is missing.[single]
+    Name is not a string.[single]
+    Asset id is not a whole number.[single]
+
+Matches:
+    One match.
+    More than one match.[if Name]
+    No match.
