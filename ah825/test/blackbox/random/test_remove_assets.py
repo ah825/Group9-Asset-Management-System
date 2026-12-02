@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.storage import remove_asset
+from src.remove_asset import remove_asset
 
 
 def random_text(rng):

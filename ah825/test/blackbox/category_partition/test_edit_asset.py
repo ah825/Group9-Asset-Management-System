@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from src.storage import edit_asset
+from src.edit_asset import edit_asset
 
 
 LAPTOP = {"asset_id": 1, "name": "Dell Laptop", "category": "Electronics",
@@ -122,7 +122,7 @@ class TestEditAssetCategoryPartition(unittest.TestCase):
     # TC15, Write Operation: Filesystem error [error]
     def test_filesystem_error(self):
         self.write_json({"assets": [LAPTOP]})
-        with patch("src.storage.os.replace", side_effect=OSError):
+        with patch("src.edit_asset.os.replace", side_effect=OSError):
             self.assertIs(edit_asset(self.edited(LAPTOP, name="Acer Laptop"), self.path), False)
         self.assertEqual(self.read_assets(), [LAPTOP])
         self.assertEqual(list(Path(self.temp.name).iterdir()), [self.path])
