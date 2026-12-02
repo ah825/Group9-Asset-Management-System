@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from src.storage import edit_asset
+from src.edit_asset import edit_asset
 
 
 LAPTOP = {"asset_id": 1, "name": "Dell Laptop", "category": "Electronics",
@@ -50,7 +50,7 @@ class TestEditAssetCondition(unittest.TestCase):
         data_folder.mkdir()
         default_file = data_folder / "assets.json"
         default_file.write_text(json.dumps({"assets": [DESK]}), encoding="utf-8")
-        with patch("src.storage.PROJECT_ROOT", Path(self.temp.name)):
+        with patch("src.edit_asset.PROJECT_ROOT", Path(self.temp.name)):
             self.assertIs(edit_asset(NEW_DESK), True)
         self.assertEqual(json.loads(default_file.read_text())["assets"], [NEW_DESK])
 
@@ -109,28 +109,28 @@ class TestEditAssetCondition(unittest.TestCase):
     # C10: write except, OSError -> True (os.replace fails)
     def test_c10_write_os_error_true(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.os.replace", side_effect=OSError):
+        with patch("src.edit_asset.os.replace", side_effect=OSError):
             self.assertIs(edit_asset(NEW_DESK, self.path), False)
         self.assertEqual(self.read_assets(), [DESK])
 
     # C11: write except, TypeError -> True (json.dump fails)
     def test_c11_write_type_error_true(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.json.dump", side_effect=TypeError):
+        with patch("src.edit_asset.json.dump", side_effect=TypeError):
             self.assertIs(edit_asset(NEW_DESK, self.path), False)
         self.assertEqual(self.read_assets(), [DESK])
 
     # C12: write except, ValueError -> True (json.dump fails)
     def test_c12_write_value_error_true(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.json.dump", side_effect=ValueError):
+        with patch("src.edit_asset.json.dump", side_effect=ValueError):
             self.assertIs(edit_asset(NEW_DESK, self.path), False)
         self.assertEqual(self.read_assets(), [DESK])
 
     # C13: temp_path is not None -> False (temp file could not be created)
     def test_c13_temp_path_none_false(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.tempfile.NamedTemporaryFile", side_effect=OSError):
+        with patch("src.edit_asset.tempfile.NamedTemporaryFile", side_effect=OSError):
             self.assertIs(edit_asset(NEW_DESK, self.path), False)
         self.assertEqual(self.read_assets(), [DESK])
 
@@ -143,7 +143,7 @@ class TestEditAssetCondition(unittest.TestCase):
     # C14: unlink except, OSError -> True (cleanup fails, edit still saved)
     def test_c14_unlink_error_true(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.Path.unlink", side_effect=OSError):
+        with patch("src.edit_asset.Path.unlink", side_effect=OSError):
             self.assertIs(edit_asset(NEW_DESK, self.path), True)
         self.assertEqual(self.read_assets(), [NEW_DESK])
 

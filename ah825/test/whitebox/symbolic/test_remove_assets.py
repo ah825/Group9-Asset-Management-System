@@ -10,7 +10,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from src.storage import remove_asset
+from src.remove_asset import remove_asset
 
 
 LAPTOP = {"asset_id": 1, "name": "Dell Laptop", "category": "Electronics",
@@ -85,14 +85,14 @@ class TestRemoveAssetSymbolic(unittest.TestCase):
     # P11: ... ∧ x.id = i ∧ ¬temp_created -> False (temp_path stays None)
     def test_p11_temp_file_not_created(self):
         self.write_json({"assets": [LAPTOP]})
-        with patch("src.storage.tempfile.NamedTemporaryFile", side_effect=OSError):
+        with patch("src.remove_asset.tempfile.NamedTemporaryFile", side_effect=OSError):
             self.assertIs(remove_asset(1, self.path), False)
         self.assertEqual(self.read_assets(), [LAPTOP])
 
     # P12: ... ∧ x.id = i ∧ temp_created ∧ ¬written -> False (temp file removed)
     def test_p12_write_fails(self):
         self.write_json({"assets": [LAPTOP]})
-        with patch("src.storage.os.replace", side_effect=OSError):
+        with patch("src.remove_asset.os.replace", side_effect=OSError):
             self.assertIs(remove_asset(1, self.path), False)
         self.assertEqual(self.read_assets(), [LAPTOP])
         self.assertEqual(list(Path(self.temp.name).iterdir()), [self.path])
@@ -106,7 +106,7 @@ class TestRemoveAssetSymbolic(unittest.TestCase):
     # P14: ... ∧ x.id = i ∧ temp_created ∧ written ∧ ¬cleanup ok -> True
     def test_p14_cleanup_fails(self):
         self.write_json({"assets": [LAPTOP]})
-        with patch("src.storage.Path.unlink", side_effect=OSError):
+        with patch("src.remove_asset.Path.unlink", side_effect=OSError):
             self.assertIs(remove_asset(1, self.path), True)
         self.assertEqual(self.read_assets(), [])
 
@@ -116,7 +116,7 @@ class TestRemoveAssetSymbolic(unittest.TestCase):
         data_folder.mkdir()
         default_file = data_folder / "assets.json"
         default_file.write_text(json.dumps({"assets": [LAPTOP]}), encoding="utf-8")
-        with patch("src.storage.PROJECT_ROOT", Path(self.temp.name)):
+        with patch("src.remove_asset.PROJECT_ROOT", Path(self.temp.name)):
             self.assertIs(remove_asset(1), True)
         self.assertEqual(json.loads(default_file.read_text())["assets"], [])
 

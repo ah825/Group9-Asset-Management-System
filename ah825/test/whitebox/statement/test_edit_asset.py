@@ -1,7 +1,7 @@
 # White-box testing: Statement Testing
 # Tool: unittest, coverage.py (statement coverage)
 # Smallest set of tests that runs every statement in edit_asset at least once.
-# Line numbers refer to src/storage.py.
+# Line numbers refer to src/edit_asset.py.
 
 import json
 import tempfile
@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from src.storage import edit_asset
+from src.edit_asset import edit_asset
 
 
 LAPTOP = {"asset_id": 1, "name": "Dell Laptop", "category": "Electronics",
@@ -31,40 +31,40 @@ class TestEditAssetStatement(unittest.TestCase):
     def write_json(self, content):
         self.path.write_text(json.dumps(content), encoding="utf-8")
 
-    # S1: covers lines 201-203 (invalid asset returns False)
+    # S1: covers lines 11-13 (invalid asset returns False)
     def test_s1_invalid_asset(self):
         self.assertIs(edit_asset(dict(DESK, value=-1), self.path), False)
 
-    # S2: covers lines 205-206, 210-219, 228-241, 247-249 (default path, asset edited and saved)
+    # S2: covers lines 15-16, 20-29, 38-51, 57-59 (default path, asset edited and saved)
     def test_s2_default_path_edit_saved(self):
         data_folder = Path(self.temp.name) / "data"
         data_folder.mkdir()
         default_file = data_folder / "assets.json"
         default_file.write_text(json.dumps({"assets": [LAPTOP, DESK]}), encoding="utf-8")
-        with patch("src.storage.PROJECT_ROOT", Path(self.temp.name)):
+        with patch("src.edit_asset.PROJECT_ROOT", Path(self.temp.name)):
             self.assertIs(edit_asset(NEW_DESK), True)
         self.assertEqual(json.loads(default_file.read_text())["assets"], [LAPTOP, NEW_DESK])
 
-    # S3: covers lines 208, 222-223 (custom path, ID not found)
+    # S3: covers lines 18, 32-33 (custom path, ID not found)
     def test_s3_custom_path_not_found(self):
         self.write_json({"assets": [LAPTOP]})
         self.assertIs(edit_asset(NEW_DESK, self.path), False)
 
-    # S4: covers lines 225-226 (invalid JSON caught by the read except)
+    # S4: covers lines 35-36 (invalid JSON caught by the read except)
     def test_s4_invalid_json(self):
         self.path.write_text("{invalid json}", encoding="utf-8")
         self.assertIs(edit_asset(NEW_DESK, self.path), False)
 
-    # S5: covers lines 243-244 (os.replace fails, caught by the write except)
+    # S5: covers lines 53-54 (os.replace fails, caught by the write except)
     def test_s5_write_fails(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.os.replace", side_effect=OSError):
+        with patch("src.edit_asset.os.replace", side_effect=OSError):
             self.assertIs(edit_asset(NEW_DESK, self.path), False)
 
-    # S6: covers lines 250-251 (deleting the temp file fails, error ignored)
+    # S6: covers lines 60-61 (deleting the temp file fails, error ignored)
     def test_s6_cleanup_fails(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.Path.unlink", side_effect=OSError):
+        with patch("src.edit_asset.Path.unlink", side_effect=OSError):
             self.assertIs(edit_asset(NEW_DESK, self.path), True)
 
 

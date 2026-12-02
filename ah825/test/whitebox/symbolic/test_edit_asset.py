@@ -10,7 +10,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from src.storage import edit_asset
+from src.edit_asset import edit_asset
 
 
 DESK = {"asset_id": 2, "name": "Desk", "category": "Furniture",
@@ -83,14 +83,14 @@ class TestEditAssetSymbolic(unittest.TestCase):
     # P10: ... ∧ x.id = a.id ∧ ¬temp_created -> False (temp_path stays None)
     def test_p10_temp_file_not_created(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.tempfile.NamedTemporaryFile", side_effect=OSError):
+        with patch("src.edit_asset.tempfile.NamedTemporaryFile", side_effect=OSError):
             self.assertIs(edit_asset(NEW_DESK, self.path), False)
         self.assertEqual(self.read_assets(), [DESK])
 
     # P11: ... ∧ x.id = a.id ∧ temp_created ∧ ¬written -> False (temp file removed)
     def test_p11_write_fails(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.os.replace", side_effect=OSError):
+        with patch("src.edit_asset.os.replace", side_effect=OSError):
             self.assertIs(edit_asset(NEW_DESK, self.path), False)
         self.assertEqual(self.read_assets(), [DESK])
         self.assertEqual(list(Path(self.temp.name).iterdir()), [self.path])
@@ -104,7 +104,7 @@ class TestEditAssetSymbolic(unittest.TestCase):
     # P13: ... ∧ x.id = a.id ∧ temp_created ∧ written ∧ ¬cleanup ok -> True
     def test_p13_cleanup_fails(self):
         self.write_json({"assets": [DESK]})
-        with patch("src.storage.Path.unlink", side_effect=OSError):
+        with patch("src.edit_asset.Path.unlink", side_effect=OSError):
             self.assertIs(edit_asset(NEW_DESK, self.path), True)
         self.assertEqual(self.read_assets(), [NEW_DESK])
 
@@ -114,7 +114,7 @@ class TestEditAssetSymbolic(unittest.TestCase):
         data_folder.mkdir()
         default_file = data_folder / "assets.json"
         default_file.write_text(json.dumps({"assets": [DESK]}), encoding="utf-8")
-        with patch("src.storage.PROJECT_ROOT", Path(self.temp.name)):
+        with patch("src.edit_asset.PROJECT_ROOT", Path(self.temp.name)):
             self.assertIs(edit_asset(NEW_DESK), True)
         self.assertEqual(json.loads(default_file.read_text())["assets"], [NEW_DESK])
 
