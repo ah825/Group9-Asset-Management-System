@@ -1,4 +1,4 @@
-Function: view_all_assets_menu(file_path=None)
+# Function: view_all_assets_menu(file_path=None)
 
 Menu Choice:
     Enter to go back.
