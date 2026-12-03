@@ -1,0 +1,35 @@
+#Category Partition Specification
+Function: standardise_status(status)
+
+#Type of the value passed in
+Input Type:
+    String.[property IsText]
+    None.[error]
+    Number.[error]
+    Boolean.[error]
+    List.[error]
+
+#What the text says once spaces and capitals are ignored
+Text Content:
+    A valid status.[if IsText][property Valid]
+    Unknown word.[if IsText][error]
+    Part of a status.[if IsText][error]
+    Empty string.[if IsText][error]
+    Whitespace only.[if IsText][error]
+
+#Which valid status it is
+Status:
+    Available.[if Valid]
+    In Use.[if Valid]
+    In Repair.[if Valid]
+    Retired.[if Valid]
+
+#How the text is written
+Format:
+    Exact standard form.[if Valid]
+    All lowercase.[if Valid]
+    All uppercase.[if Valid]
+    Spaces before and after.[if Valid]
+    No spaces.[if Valid]
+    Extra spaces inside.[if Valid][single]
+    Tabs or newlines.[if Valid][single]
