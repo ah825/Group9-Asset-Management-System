@@ -6,3 +6,4 @@ from src.storage import add_asset
 init_storage()
 
 add_asset()
+
