@@ -1,0 +1,3 @@
+from tr169.test.blackbox.category_partition.test_generate_inventory_report_blackbox import (
+    TestGenerateInventoryReportBlackbox as TestGenerateInventoryReportBranch
+)
