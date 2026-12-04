@@ -1,0 +1,27 @@
+import json
+import tempfile
+from pathlib import Path
+from src.sort_assets import sort_assets_by_id
+
+
+def random_sort_assets(ids: list[int]) -> bool:
+    if not isinstance(ids, list):
+        return False
+
+    with tempfile.TemporaryDirectory() as directory:
+        path = Path(directory) / "assets.json"
+
+        data = {
+            "assets": [
+                {"asset_id": asset_id}
+                for asset_id in ids
+            ]
+        }
+
+        try:
+            with path.open("w", encoding="utf-8") as file:
+                json.dump(data, file)
+        except (TypeError, ValueError, OSError):
+            return False
+
+        return sort_assets_by_id(path)
