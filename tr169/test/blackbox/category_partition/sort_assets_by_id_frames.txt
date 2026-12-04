@@ -1,0 +1,149 @@
+
+Test Case 1  		<error>
+   Storage File :  Missing file
+
+
+Test Case 2  		<error>
+   Storage File :  Invalid JSON
+
+
+Test Case 3  		<error>
+   Storage File :  File access error
+
+
+Test Case 4  		<error>  (follows [if])
+   JSON Structure :  Invalid root type
+
+
+Test Case 5  		<error>  (follows [if])
+   JSON Structure :  Missing assets key
+
+
+Test Case 6  		<error>  (follows [if])
+   JSON Structure :  Invalid assets type
+
+
+Test Case 7  		<single>  (follows [if])
+   Inventory Size :  Empty inventory
+
+
+Test Case 8  		<error>  (follows [if])
+   Asset Structure :  Not a dictionary
+
+
+Test Case 9  		<error>  (follows [if])
+   Asset Structure :  Missing asset ID
+
+
+Test Case 10 		<error>  (follows [if])
+   Asset ID :  Invalid ID type
+
+
+Test Case 11 		<error>  (follows [if])
+   Asset ID :  Zero ID
+
+
+Test Case 12 		<error>  (follows [if])
+   Asset ID :  Negative ID
+
+
+Test Case 13 		<error>  (follows [if])
+   Asset ID :  Duplicate IDs
+
+
+Test Case 14 		<error>  (follows [if])
+   Writing Operation :  Temporary file creation error
+
+
+Test Case 15 		<error>  (follows [if])
+   Writing Operation :  File replacement error
+
+
+Test Case 16 		<single>  (follows [if])
+   Writing Operation :  Temporary file cleanup error
+
+
+Test Case 17 		(Key = 1.1.1.2.1.1.1.1.)
+   Storage Path      :  Default path
+   Storage File      :  Valid JSON file
+   JSON Structure    :  Valid root and assets list
+   Inventory Size    :  Single asset
+   Asset Structure   :  Valid dictionary
+   Asset ID          :  Valid positive integer
+   Asset Ordering    :  Single asset
+   Writing Operation :  Successful write
+
+
+Test Case 18 		(Key = 1.1.1.3.1.1.2.1.)
+   Storage Path      :  Default path
+   Storage File      :  Valid JSON file
+   JSON Structure    :  Valid root and assets list
+   Inventory Size    :  Multiple assets
+   Asset Structure   :  Valid dictionary
+   Asset ID          :  Valid positive integer
+   Asset Ordering    :  Already sorted
+   Writing Operation :  Successful write
+
+
+Test Case 19 		(Key = 1.1.1.3.1.1.3.1.)
+   Storage Path      :  Default path
+   Storage File      :  Valid JSON file
+   JSON Structure    :  Valid root and assets list
+   Inventory Size    :  Multiple assets
+   Asset Structure   :  Valid dictionary
+   Asset ID          :  Valid positive integer
+   Asset Ordering    :  Unsorted
+   Writing Operation :  Successful write
+
+
+Test Case 20 		(Key = 1.1.1.3.1.1.4.1.)
+   Storage Path      :  Default path
+   Storage File      :  Valid JSON file
+   JSON Structure    :  Valid root and assets list
+   Inventory Size    :  Multiple assets
+   Asset Structure   :  Valid dictionary
+   Asset ID          :  Valid positive integer
+   Asset Ordering    :  Reverse order
+   Writing Operation :  Successful write
+
+
+Test Case 21 		(Key = 2.1.1.2.1.1.1.1.)
+   Storage Path      :  Custom path
+   Storage File      :  Valid JSON file
+   JSON Structure    :  Valid root and assets list
+   Inventory Size    :  Single asset
+   Asset Structure   :  Valid dictionary
+   Asset ID          :  Valid positive integer
+   Asset Ordering    :  Single asset
+   Writing Operation :  Successful write
+
+
+Test Case 22 		(Key = 2.1.1.3.1.1.2.1.)
+   Storage Path      :  Custom path
+   Storage File      :  Valid JSON file
+   JSON Structure    :  Valid root and assets list
+   Inventory Size    :  Multiple assets
+   Asset Structure   :  Valid dictionary
+   Asset ID          :  Valid positive integer
+   Asset Ordering    :  Already sorted
+   Writing Operation :  Successful write
+
+
+Test Case 23 		(Key = 2.1.1.3.1.1.3.1.)
+   Storage Path      :  Custom path
+   Storage File      :  Valid JSON file
+   JSON Structure    :  Valid root and assets list
+   Inventory Size    :  Multiple assets
+   Asset Structure   :  Valid dictionary
+   Asset ID          :  Valid positive integer
+   Asset Ordering    :  Unsorted
+   Writing Operation :  Successful write
+
+
+Test Case 24 		(Key = 2.1.1.3.1.1.4.1.)
+   Storage Path      :  Custom path
+   Storage File      :  Valid JSON file
+   JSON Structure    :  Valid root and assets list
+   Inventory Size    :  Multiple assets
+   Asset Structure   :  Valid dictionary
+   Asset ID      

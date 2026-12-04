@@ -1,0 +1,44 @@
+Storage Path:
+    Default path. [property ValidPath]
+    Custom path. [property ValidPath]
+
+Storage File:
+    Valid JSON file. [if ValidPath] [property ValidFile]
+    Missing file. [error]
+    Invalid JSON. [error]
+    File access error. [error]
+
+JSON Structure:
+    Valid root and assets list. [if ValidFile] [property ValidStructure]
+    Invalid root type. [if ValidFile] [error]
+    Missing assets key. [if ValidFile] [error]
+    Invalid assets type. [if ValidFile] [error]
+
+Inventory Size:
+    Empty inventory. [if ValidStructure] [single]
+    Single asset. [if ValidStructure] [property HasAssets, SingleAsset]
+    Multiple assets. [if ValidStructure] [property HasAssets, MultipleAssets]
+
+Asset Structure:
+    Valid dictionary. [if HasAssets] [property ValidAsset]
+    Not a dictionary. [if HasAssets] [error]
+    Missing asset ID. [if HasAssets] [error]
+
+Asset ID:
+    Valid positive integer. [if ValidAsset] [property ValidID]
+    Invalid ID type. [if ValidAsset] [error]
+    Zero ID. [if ValidAsset] [error]
+    Negative ID. [if ValidAsset] [error]
+    Duplicate IDs. [if MultipleAssets] [error]
+
+Asset Ordering:
+    Single asset. [if ValidID && SingleAsset]
+    Already sorted. [if ValidID && MultipleAssets]
+    Unsorted. [if ValidID && MultipleAssets]
+    Reverse order. [if ValidID && MultipleAssets]
+
+Writing Operation:
+    Successful write. [if ValidID]
+    Temporary file creation error. [if ValidID] [error]
+    File replacement error. [if ValidID] [error]
+    Temporary file cleanup error. [if ValidID] [single]
