@@ -1,5 +1,5 @@
 # white box testing - mutation testing
-# tool: mutmut (mutants), unittest (tests)
+# tool: unittest
 # kills the filter_assets mutants that survived the category partition, condition and loop tests
 # two other mutants survive because they are equivalent (they never change the result):
 #   matches_text = False -> None, both count as false in "if not matches_text"

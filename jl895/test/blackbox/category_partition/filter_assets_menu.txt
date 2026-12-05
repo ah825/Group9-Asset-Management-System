@@ -1,4 +1,4 @@
-Function: filter_assets_menu(file_path=None)
+# Function: filter_assets_menu(file_path=None)
 
 Menu Choice:
     Enter to go back.

@@ -1,4 +1,4 @@
-Function: filter_assets(category=None, status=None, location=None, min_value=None, max_value=None, file_path=None)
+# Function: filter_assets(category=None, status=None, location=None, min_value=None, max_value=None, file_path=None)
 
 Category Filter:
     Not given.

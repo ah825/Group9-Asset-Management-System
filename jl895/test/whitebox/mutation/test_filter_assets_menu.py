@@ -1,5 +1,5 @@
 # white box testing - mutation testing
-# tool: mutmut (mutants), unittest (tests)
+# tool: unittest
 # kills the filter_assets_menu mutants that survived the category partition, condition and loop tests
 # most of them changed printed text ("text" -> "XXtextXX") so these tests check whole lines
 # three other mutants survive because they are equivalent (they never change the result):
