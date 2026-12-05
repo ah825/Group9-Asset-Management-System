@@ -1,0 +1,40 @@
+# Function: view_all_assets(sort_by="asset_id", descending=False, file_path=None)
+
+Sort Field:
+    Number field.
+    Text field.
+    Not given.[single]
+    Not a known field.[error]
+    Not a string.[error]
+
+Order:
+    Ascending.
+    Descending.
+    Not a boolean.[error]
+
+Storage File:
+    Given path exists.[property FileExists]
+    Default path (not given).[single]
+    Missing.[error]
+    Path is a directory.[error]
+    Path is not text or a Path.[error]
+
+File Content:
+    Valid assets list.[if FileExists]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    Not UTF-8 text.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+Asset Records:
+    All valid.[if FileExists]
+    Record is not a dictionary.[single]
+    Sort field is missing.[single]
+    Number field is not a number.[single]
+    Number field is infinity or NaN.[single]
+    Text field is not a string.[single]
+    Text field is blank.[single]
+    Text with different capitals and spaces.[single]
+    Same sort value.[single]
