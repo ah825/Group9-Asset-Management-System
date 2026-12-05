@@ -1,0 +1,44 @@
+#Category Partition Specification
+Function: find_available_ids(file_path=None)
+
+#Path passed in
+File Path Input:
+    None (default path).
+    Text path.
+    Path object.
+    Wrong type.[error]
+
+#Storage file
+Storage File:
+    Exists.[property FileExists]
+    Missing.[error]
+    Path is a directory.[error]
+
+#Contents of the storage file
+File Content:
+    Valid assets list.[if FileExists][property HasAssets]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+#How the used IDs are spread out
+ID Pattern:
+    No gaps.[if HasAssets]
+    One gap.[if HasAssets]
+    Several gaps.[if HasAssets]
+    Gap at the start.[if HasAssets]
+    Only one asset.[if HasAssets]
+    IDs out of order.[if HasAssets]
+    Duplicate IDs.[if HasAssets][single]
+
+#Individual asset records
+Asset Records:
+    All valid.[if HasAssets]
+    Record is not a dictionary.[single]
+    Record has no asset_id.[single]
+    ID is not a whole number.[single]
+    ID is True or False.[single]
+    ID is zero or negative.[single]
+    No valid IDs at all.[single]
