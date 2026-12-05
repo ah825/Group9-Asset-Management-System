@@ -1,0 +1,47 @@
+#Category Partition Specification
+Function: find_duplicate_assets(file_path=None)
+
+#Path passed in
+File Path Input:
+    None (default path).
+    Text path.
+    Path object.
+    Wrong type.[error]
+
+#Storage file
+Storage File:
+    Exists.[property FileExists]
+    Missing.[error]
+    Path is a directory.[error]
+
+#Contents of the storage file
+File Content:
+    Valid assets list.[if FileExists][property HasAssets]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+#How many duplicates are in the file
+Duplicates:
+    No duplicates.[if HasAssets]
+    One pair.[if HasAssets][property Duplicate]
+    Group of three or more.[if HasAssets][property Duplicate]
+    Several groups.[if HasAssets][single]
+
+#How the name, category and location compare
+Matching:
+    Exact same text.[if Duplicate]
+    Different capitals.[if Duplicate]
+    Different spaces.[if Duplicate]
+    Same name and category, different location.[if HasAssets]
+    Same name, different category.[if HasAssets]
+
+#Individual asset records
+Asset Records:
+    All valid.[if HasAssets]
+    Record is not a dictionary.[single]
+    Record is missing a field.[single]
+    Field is not text.[single]
+    Field is blank.[single]
