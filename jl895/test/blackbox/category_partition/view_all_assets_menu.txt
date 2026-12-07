@@ -1,0 +1,45 @@
+# Function: view_all_assets_menu(file_path=None)
+
+Menu Choice:
+    Enter to go back.
+    Sort assets.[property Sort]
+    View by category.[property Category]
+    Filter assets.[single]
+    Invalid option.[error]
+
+Sort Field Number:
+    Valid number.[if Sort]
+    Number out of range.[error]
+    Not a number.[error]
+
+Sort Direction:
+    Ascending.[if Sort]
+    Descending.[if Sort]
+    Invalid.[error]
+
+Existing Categories:
+    Some categories.
+    No categories.[single]
+    Same category with different capitals and spaces.[single]
+
+Category Number:
+    Valid number.[if Category]
+    Blank (all categories).[if Category]
+    Number out of range.[error]
+    Not a number.[error]
+
+Options Used:
+    One option.
+    Sort and category together.[single]
+
+Storage File:
+    Valid file.[property FileOk]
+    Default path (not given).[single]
+    Missing or broken.[error]
+    Category cannot be loaded.[error]
+
+Assets:
+    Some assets.[if FileOk]
+    No assets.[single]
+    Value is not a number.[single]
+    Missing fields.[single]
