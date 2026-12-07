@@ -1,0 +1,34 @@
+# Function: search_assets_menu(file_path=None)
+
+Menu Choice:
+    Search by name.[property Name]
+    Search by asset id.[property Id]
+    Enter to go back.[single]
+    Invalid option.[error]
+
+Search Text:
+    Part of a name.[if Name]
+    Positive whole number.[if Id]
+    Different capitals and spaces.[if Name][single]
+    Blank.[error]
+    Zero or negative number.[error]
+    Not a whole number.[error]
+
+Matches:
+    One match.
+    More than one match.[if Name]
+    No match.
+
+Searches Done:
+    One search.
+    More than one search.[single]
+
+Storage File:
+    Valid file.[property FileOk]
+    Default path (not given).[single]
+    Missing or broken.[error]
+
+Assets:
+    Some assets.[if FileOk]
+    Value is not a number.[single]
+    Missing fields.[single]
