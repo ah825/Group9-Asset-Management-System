@@ -1,0 +1,40 @@
+#Category Partition Specification
+Function: convert_value(value, currency)
+
+#Type of the value passed in
+Value Type:
+    Integer.[property Number]
+    Float.[property Number]
+    Boolean.[error]
+    Text.[error]
+    None.[error]
+
+#Size of the value
+Value Size:
+    Zero (lowest allowed).[if Number]
+    Smallest positive amount (0.01).[if Number]
+    Normal positive amount.[if Number]
+    Very large amount.[if Number][single]
+    Negative (-0.01).[if Number][error]
+    Infinity.[if Number][error]
+    Not a number (NaN).[if Number][error]
+
+#Type of the currency passed in
+Currency Type:
+    Text.[property Text]
+    Not text.[error]
+
+#Which currency it is once spaces and capitals are ignored
+Currency Code:
+    USD.[if Text]
+    EUR.[if Text]
+    JPY.[if Text]
+    Unknown code.[if Text][error]
+    Empty.[if Text][error]
+
+#How the currency code is written
+Currency Format:
+    Capitals.[if Text]
+    Lowercase.[if Text]
+    Spaces around.[if Text]
+    Spaces inside.[if Text][single]
