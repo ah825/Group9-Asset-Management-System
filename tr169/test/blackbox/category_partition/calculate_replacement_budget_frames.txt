@@ -1,0 +1,306 @@
+
+Test Case 1  		<error>
+   Inventory Input :  Not a list
+
+
+Test Case 2  		<error>
+   Selected IDs Input :  Not a list
+
+
+Test Case 3  		<error>
+   Contingency Percentage :  Invalid type
+
+
+Test Case 4  		<error>
+   Contingency Percentage :  Negative percentage
+
+
+Test Case 5  		<error>
+   Contingency Percentage :  Above one hundred
+
+
+Test Case 6  		<error>
+   Contingency Percentage :  Non-finite percentage
+
+
+Test Case 7  		<single>
+   Selected Asset IDs :  Empty selection
+
+
+Test Case 8  		<error>
+   Selected Asset IDs :  Invalid ID type
+
+
+Test Case 9  		<error>
+   Selected Asset IDs :  Zero ID
+
+
+Test Case 10 		<error>
+   Selected Asset IDs :  Negative ID
+
+
+Test Case 11 		<error>
+   Selected Asset IDs :  Duplicate selected IDs
+
+
+Test Case 12 		<single>
+   Inventory Records :  Empty inventory
+
+
+Test Case 13 		<error>
+   Inventory Records :  Asset not a dictionary
+
+
+Test Case 14 		<error>
+   Inventory Records :  Missing asset ID
+
+
+Test Case 15 		<error>
+   Inventory Records :  Missing asset value
+
+
+Test Case 16 		<error>
+   Inventory Records :  Invalid asset ID type
+
+
+Test Case 17 		<error>
+   Inventory Records :  Zero asset ID
+
+
+Test Case 18 		<error>
+   Inventory Records :  Negative asset ID
+
+
+Test Case 19 		<error>
+   Inventory Records :  Duplicate inventory IDs
+
+
+Test Case 20 		<error>
+   Asset Values :  Invalid value type
+
+
+Test Case 21 		<error>
+   Asset Values :  Boolean value
+
+
+Test Case 22 		<error>
+   Asset Values :  Negative value
+
+
+Test Case 23 		<error>
+   Asset Values :  Infinite value
+
+
+Test Case 24 		<error>
+   Asset Values :  NaN value
+
+
+Test Case 25 		<error>
+   Asset Values :  Integer overflow
+
+
+Test Case 26 		<error>
+   Asset Availability :  Selected ID does not exist
+
+
+Test Case 27 		<error>
+   Budget Calculation :  Non-finite budget
+
+
+Test Case 28 		(Key = 1.1.1.2.2.1.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Zero
+   Selected Asset IDs     :  Single valid ID
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive integer
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 29 		(Key = 1.1.1.2.2.2.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Zero
+   Selected Asset IDs     :  Single valid ID
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive float
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 30 		(Key = 1.1.1.2.2.3.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Zero
+   Selected Asset IDs     :  Single valid ID
+   Inventory Records      :  Valid records
+   Asset Values           :  Zero
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 31 		(Key = 1.1.1.3.2.1.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Zero
+   Selected Asset IDs     :  Multiple valid IDs
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive integer
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 32 		(Key = 1.1.1.3.2.2.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Zero
+   Selected Asset IDs     :  Multiple valid IDs
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive float
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 33 		(Key = 1.1.1.3.2.3.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Zero
+   Selected Asset IDs     :  Multiple valid IDs
+   Inventory Records      :  Valid records
+   Asset Values           :  Zero
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 34 		(Key = 1.1.2.2.2.1.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Between zero and one hundred
+   Selected Asset IDs     :  Single valid ID
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive integer
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 35 		(Key = 1.1.2.2.2.2.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Between zero and one hundred
+   Selected Asset IDs     :  Single valid ID
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive float
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 36 		(Key = 1.1.2.2.2.3.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Between zero and one hundred
+   Selected Asset IDs     :  Single valid ID
+   Inventory Records      :  Valid records
+   Asset Values           :  Zero
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 37 		(Key = 1.1.2.3.2.1.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Between zero and one hundred
+   Selected Asset IDs     :  Multiple valid IDs
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive integer
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 38 		(Key = 1.1.2.3.2.2.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Between zero and one hundred
+   Selected Asset IDs     :  Multiple valid IDs
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive float
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 39 		(Key = 1.1.2.3.2.3.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  Between zero and one hundred
+   Selected Asset IDs     :  Multiple valid IDs
+   Inventory Records      :  Valid records
+   Asset Values           :  Zero
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 40 		(Key = 1.1.3.2.2.1.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  One hundred
+   Selected Asset IDs     :  Single valid ID
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive integer
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 41 		(Key = 1.1.3.2.2.2.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  One hundred
+   Selected Asset IDs     :  Single valid ID
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive float
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 42 		(Key = 1.1.3.2.2.3.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  One hundred
+   Selected Asset IDs     :  Single valid ID
+   Inventory Records      :  Valid records
+   Asset Values           :  Zero
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 43 		(Key = 1.1.3.3.2.1.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  One hundred
+   Selected Asset IDs     :  Multiple valid IDs
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive integer
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 44 		(Key = 1.1.3.3.2.2.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  One hundred
+   Selected Asset IDs     :  Multiple valid IDs
+   Inventory Records      :  Valid records
+   Asset Values           :  Positive float
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+
+
+Test Case 45 		(Key = 1.1.3.3.2.3.1.1.)
+   Inventory Input        :  Valid list
+   Selected IDs Input     :  Valid list
+   Contingency Percentage :  One hundred
+   Selected Asset IDs     :  Multiple valid IDs
+   Inventory Records      :  Valid records
+   Asset Values           :  Zero
+   Asset Availability     :  All selected IDs exist
+   Budget Calculation     :  Finite budget
+

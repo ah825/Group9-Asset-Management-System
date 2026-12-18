@@ -81,18 +81,3 @@ def calculate_replacement_budget(assets, asset_ids, contingency_percentage=0):
         "total_budget": round(total_budget, 2),
     }
 
-if __name__ == "__main__":
-    assets = [
-        {"asset_id": 1, "value": 1000},
-        {"asset_id": 2, "value": 300},
-        {"asset_id": 3, "value": 500},
-        {"asset_id": 4, "value": 2000}
-    ]
-
-    print(calculate_replacement_budget(assets, [1, 3], 10))
-    print(calculate_replacement_budget(assets, [1, 3]))
-    print(calculate_replacement_budget(assets, [], 10))
-    print(calculate_replacement_budget(assets, [1, 1], 10))
-    print(calculate_replacement_budget(assets, [5], 10))
-
-
