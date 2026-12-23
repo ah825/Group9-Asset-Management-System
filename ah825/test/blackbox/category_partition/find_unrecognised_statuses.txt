@@ -1,0 +1,50 @@
+#Category Partition Specification
+Function: find_unrecognised_statuses(file_path=None)
+
+#Path passed in
+File Path Input:
+    None (default path).
+    Text path.
+    Path object.
+    Wrong type.[error]
+
+#Storage file
+Storage File:
+    Exists.[property FileExists]
+    Missing.[error]
+    Path is a directory.[error]
+
+#Contents of the storage file
+File Content:
+    Valid assets list.[if FileExists][property HasAssets]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+#How many statuses are unrecognised
+Statuses In File:
+    All standard.[if HasAssets]
+    One unrecognised.[if HasAssets]
+    Several unrecognised.[if HasAssets]
+    All unrecognised.[if HasAssets][single]
+
+#How a standard status is written (still recognised)
+Recognised Format:
+    Exact standard form.[if HasAssets]
+    Different capitals.[if HasAssets]
+    Different spaces.[if HasAssets]
+
+#What kind of unrecognised status it is
+Unrecognised Kind:
+    Misspelt status.[if HasAssets]
+    Unknown word.[if HasAssets]
+    Blank text.[if HasAssets][single]
+
+#Individual asset records
+Asset Records:
+    All valid.[if HasAssets]
+    Record is not a dictionary.[single]
+    Record has no status.[single]
+    Status is not text.[single]
