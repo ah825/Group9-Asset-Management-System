@@ -1,0 +1,232 @@
+
+Test Case 1  		<error>
+   Inventory Input :  Invalid input type
+
+
+Test Case 2  		<single>  (follows [if])
+   Inventory Size :  Empty inventory
+
+
+Test Case 3  		<error>  (follows [if])
+   Asset Structure :  Not a dictionary
+
+
+Test Case 4  		<error>  (follows [if])
+   Required Fields :  Missing location
+
+
+Test Case 5  		<error>  (follows [if])
+   Required Fields :  Missing value
+
+
+Test Case 6  		<error>  (follows [if])
+   Location :  Invalid location type
+
+
+Test Case 7  		<error>  (follows [if])
+   Location :  Empty location
+
+
+Test Case 8  		<error>  (follows [if])
+   Location :  Whitespace only location
+
+
+Test Case 9  		<error>  (follows [if])
+   Asset Value :  Negative value
+
+
+Test Case 10 		<error>  (follows [if])
+   Asset Value :  Invalid value type
+
+
+Test Case 11 		<error>  (follows [if])
+   Asset Value :  Boolean value
+
+
+Test Case 12 		<error>  (follows [if])
+   Asset Value :  Infinite value
+
+
+Test Case 13 		<error>  (follows [if])
+   Asset Value :  NaN value
+
+
+Test Case 14 		(Key = 1.2.1.1.1.1.1.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Single asset
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive integer
+   Location Distribution :  Single asset location
+
+
+Test Case 15 		(Key = 1.2.1.1.1.2.1.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Single asset
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive float
+   Location Distribution :  Single asset location
+
+
+Test Case 16 		(Key = 1.2.1.1.1.3.1.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Single asset
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Zero value
+   Location Distribution :  Single asset location
+
+
+Test Case 17 		(Key = 1.3.1.1.1.1.2.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive integer
+   Location Distribution :  Multiple assets same location
+
+
+Test Case 18 		(Key = 1.3.1.1.1.1.3.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive integer
+   Location Distribution :  Multiple distinct categories
+
+
+Test Case 19 		(Key = 1.3.1.1.1.1.4.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive integer
+   Location Distribution :  Mixed repeated categories
+
+
+Test Case 20 		(Key = 1.3.1.1.1.1.5.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive integer
+   Location Distribution :  Mixed location capitalisation
+
+
+Test Case 21 		(Key = 1.3.1.1.1.1.6.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive integer
+   Location Distribution :  Location surrounding whitespace
+
+
+Test Case 22 		(Key = 1.3.1.1.1.2.2.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive float
+   Location Distribution :  Multiple assets same location
+
+
+Test Case 23 		(Key = 1.3.1.1.1.2.3.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive float
+   Location Distribution :  Multiple distinct categories
+
+
+Test Case 24 		(Key = 1.3.1.1.1.2.4.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive float
+   Location Distribution :  Mixed repeated categories
+
+
+Test Case 25 		(Key = 1.3.1.1.1.2.5.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive float
+   Location Distribution :  Mixed location capitalisation
+
+
+Test Case 26 		(Key = 1.3.1.1.1.2.6.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Positive float
+   Location Distribution :  Location surrounding whitespace
+
+
+Test Case 27 		(Key = 1.3.1.1.1.3.2.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Zero value
+   Location Distribution :  Multiple assets same location
+
+
+Test Case 28 		(Key = 1.3.1.1.1.3.3.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Zero value
+   Location Distribution :  Multiple distinct categories
+
+
+Test Case 29 		(Key = 1.3.1.1.1.3.4.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Zero value
+   Location Distribution :  Mixed repeated categories
+
+
+Test Case 30 		(Key = 1.3.1.1.1.3.5.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Zero value
+   Location Distribution :  Mixed location capitalisation
+
+
+Test Case 31 		(Key = 1.3.1.1.1.3.6.)
+   Inventory Input       :  Valid list
+   Inventory Size        :  Multiple assets
+   Asset Structure       :  Valid dictionary
+   Required Fields       :  Both fields present
+   Location              :  Valid location
+   Asset Value           :  Zero value
+   Location Distribution :  Location surrounding whitespace
+

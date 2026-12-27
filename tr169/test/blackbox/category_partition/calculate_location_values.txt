@@ -1,0 +1,41 @@
+Inventory Input:
+    Valid list. [property ValidList]
+    Invalid input type. [error]
+
+Inventory Size:
+    Empty inventory. [if ValidList] [single]
+    Single asset. [if ValidList] [property HasAssets, SingleAsset]
+    Multiple assets. [if ValidList] [property HasAssets, MultipleAssets]
+
+Asset Structure:
+    Valid dictionary. [if HasAssets] [property ValidAsset]
+    Not a dictionary. [if HasAssets] [error]
+
+Required Fields:
+    Both fields present. [if ValidAsset] [property ValidFields]
+    Missing location. [if ValidAsset] [error]
+    Missing value. [if ValidAsset] [error]
+
+Location:
+    Valid location. [if ValidFields] [property ValidLocation]
+    Invalid location type. [if ValidFields] [error]
+    Empty location. [if ValidFields] [error]
+    Whitespace only location. [if ValidFields] [error]
+
+Asset Value:
+    Positive integer. [if ValidLocation] [property ValidValue]
+    Positive float. [if ValidLocation] [property ValidValue]
+    Zero value. [if ValidLocation] [property ValidValue]
+    Negative value. [if ValidLocation] [error]
+    Invalid value type. [if ValidLocation] [error]
+    Boolean value. [if ValidLocation] [error]
+    Infinite value. [if ValidLocation] [error]
+    NaN value. [if ValidLocation] [error]
+
+Location Distribution:
+    Single asset location. [if ValidValue && SingleAsset]
+    Multiple assets same location. [if ValidValue && MultipleAssets]
+    Multiple distinct categories. [if ValidValue && MultipleAssets]
+    Mixed repeated categories. [if ValidValue && MultipleAssets]
+    Mixed location capitalisation. [if ValidValue && MultipleAssets]
+    Location surrounding whitespace. [if ValidValue && MultipleAssets]
