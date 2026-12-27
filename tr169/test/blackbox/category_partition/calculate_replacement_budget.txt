@@ -1,0 +1,63 @@
+# Inventory Input
+Inventory Input:
+    Valid list.
+    Not a list. [error]
+
+# Selected IDs Input
+Selected IDs Input:
+    Valid list.
+    Not a list. [error]
+
+# Contingency Percentage
+Contingency Percentage:
+    Zero. [property ZeroContingency]
+    Between zero and one hundred. [property PositiveContingency]
+    One hundred. [property MaximumContingency]
+    Invalid type. [error]
+    Negative percentage. [error]
+    Above one hundred. [error]
+    Non-finite percentage. [error]
+
+# Selected Asset IDs
+Selected Asset IDs:
+    Empty selection. [single]
+    Single valid ID. [property ValidSelection]
+    Multiple valid IDs. [property ValidSelection]
+    Invalid ID type. [error]
+    Zero ID. [error]
+    Negative ID. [error]
+    Duplicate selected IDs. [error]
+
+# Inventory Records
+Inventory Records:
+    Empty inventory. [single]
+    Valid records.
+    Asset not a dictionary. [error]
+    Missing asset ID. [error]
+    Missing asset value. [error]
+    Invalid asset ID type. [error]
+    Zero asset ID. [error]
+    Negative asset ID. [error]
+    Duplicate inventory IDs. [error]
+
+# Asset Values
+Asset Values:
+    Positive integer. [if ValidSelection]
+    Positive float. [if ValidSelection]
+    Zero. [if ValidSelection]
+    Invalid value type. [error]
+    Boolean value. [error]
+    Negative value. [error]
+    Infinite value. [error]
+    NaN value. [error]
+    Integer overflow. [error]
+
+# Asset Availability
+Asset Availability:
+    All selected IDs exist. [if ValidSelection]
+    Selected ID does not exist. [error]
+
+# Budget Calculation
+Budget Calculation:
+    Finite budget.
+    Non-finite budget. [error]
