@@ -62,3 +62,58 @@ def highest_lowest_assets(category=None, file_path=None):
             lowest.append(asset)
 
     return highest, lowest
+
+
+def highest_lowest_assets_menu(file_path=None):
+    print("\n Highest and Lowest Value Assets")
+
+    while True:
+        print("\n1. Check all assets")
+        print("2. Check one category")
+        choice = input("Choose an option (or press Enter to go back): ").strip()
+
+        if choice == "":
+            return True
+
+        if choice not in ("1", "2"):
+            print("Invalid option")
+            continue
+
+        category = None
+        if choice == "2":
+            category = input("Enter the category to check: ").strip()
+            if category == "":
+                print("Category cannot be blank")
+                continue
+
+        results = highest_lowest_assets(category, file_path)
+        if not isinstance(results, tuple):
+            print("Unable to load assets")
+            return False
+
+        highest, lowest = results
+        if not highest:
+            if category is None:
+                print("No assets with a valid value found")
+            else:
+                print(f"No assets with a valid value found in '{category}'")
+            continue
+
+        header = f"{'ID':<6}{'Name':<25}{'Category':<20}{'Status':<14}{'Location':<16}{'Value':>12}"
+        for title, assets in (("Highest value", highest), ("Lowest value", lowest)):
+            print(f"\n{title}")
+            print(header)
+            print("-" * len(header))
+            for asset in assets:
+                print(
+                    f"{str(asset.get('asset_id', 'N/A')):<6}"
+                    f"{str(asset.get('name', 'N/A')):<25}"
+                    f"{str(asset.get('category', 'N/A')):<20}"
+                    f"{str(asset.get('status', 'N/A')):<14}"
+                    f"{str(asset.get('location', 'N/A')):<16}"
+                    f"{asset['value']:>12,.2f}"
+                )
+
+
+if __name__ == "__main__":
+    highest_lowest_assets_menu()
