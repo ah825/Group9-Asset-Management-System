@@ -1,0 +1,40 @@
+# Function: compare_assets_menu(file_path=None)
+
+First Id:
+    Positive whole number.[property FirstOk]
+    Extra spaces and zeros.[single]
+    Enter to go back.[single]
+    Zero.[error]
+    Negative number.[error]
+    Not a number.[error]
+
+Second Id:
+    Positive whole number.[if FirstOk]
+    Blank.[error]
+    Zero.[error]
+    Not a number.[error]
+    Same as the first.[error]
+
+Assets Found:
+    Both exist.[property BothExist]
+    One does not exist.[single]
+    Neither exists.[single]
+
+Text Details:
+    All the same.[if BothExist]
+    All different.[if BothExist]
+    Missing from one asset.[single]
+
+Values:
+    Both the same.[if BothExist]
+    Different.[if BothExist]
+    Not valid.[single]
+
+Comparisons Done:
+    One comparison.
+    More than one comparison.[single]
+
+Storage File:
+    Valid file.
+    Default path (not given).[single]
+    Missing or broken.[error]
