@@ -72,3 +72,51 @@ def compare_assets(first_id, second_id, file_path=None):
             return missing, details, None
 
     return missing, details, round(abs(first["value"] - second["value"]), 2)
+
+
+def compare_assets_menu(file_path=None):
+    print("\n Compare Two Assets")
+
+    while True:
+        first = input("\nEnter the first asset id (or press Enter to go back): ").strip()
+        if first == "":
+            return True
+        second = input("Enter the second asset id: ").strip()
+
+        if not first.isdecimal() or not second.isdecimal() or int(first) <= 0 or int(second) <= 0:
+            print("Asset ids must be positive whole numbers")
+            continue
+        if int(first) == int(second):
+            print("Enter two different asset ids")
+            continue
+
+        results = compare_assets(int(first), int(second), file_path)
+        if not isinstance(results, tuple):
+            print("Unable to load assets")
+            return False
+
+        missing, details, difference = results
+        if missing:
+            for asset_id in missing:
+                print(f"No asset found with id {asset_id}")
+            continue
+
+        header = f"{'Detail':<12}{f'Asset {int(first)}':<25}{f'Asset {int(second)}':<25}{'Result':<9}"
+        print(f"\n{header}")
+        print("-" * len(header))
+        for field, first_detail, second_detail, same in details:
+            print(
+                f"{field.capitalize():<12}"
+                f"{str(first_detail if first_detail is not None else 'N/A'):<25}"
+                f"{str(second_detail if second_detail is not None else 'N/A'):<25}"
+                f"{'Same' if same else 'Different'}"
+            )
+
+        if difference is None:
+            print("Difference in value: N/A")
+        else:
+            print(f"Difference in value: {difference:,.2f}")
+
+
+if __name__ == "__main__":
+    compare_assets_menu()
