@@ -1,0 +1,40 @@
+# Function: page_assets_menu(file_path=None)
+
+Page Size:
+    Fewer than the number of assets.
+    More than the number of assets.[single]
+    Extra spaces around it.[single]
+    Enter to go back.[single]
+    Zero.[error]
+    Negative.[error]
+    Decimal number.[error]
+    Not a number.[error]
+
+Current Page:
+    First.
+    Middle.
+    Last.
+
+Menu Choice:
+    Next page.
+    Previous page.
+    Go to a page.
+    Enter to go back.[single]
+    Not on the menu.[error]
+
+Page Number Typed:
+    Exists.
+    Zero.[error]
+    After the last page.[error]
+    Not a number.[error]
+    Blank.[error]
+
+Assets:
+    Some to view.
+    None in the file.[single]
+    Details are missing.[single]
+
+Storage File:
+    Valid file.
+    Default path (not given).[single]
+    Missing or broken.[error]
