@@ -1,0 +1,539 @@
+
+# Sprint 3 - Concolic Testing Evidence
+
+## 1. Calculate Category Values (calculate_category_values)
+
+### Initial concrete execution
+
+Input:
+
+
+assets = [
+    {"category": "Electronics", "value": 100}
+]
+
+
+Expected result:
+
+
+{
+    "electronics": {"total": 100.0, "average": 100.0}
+}
+
+
+### Symbolic predicates
+
+| Predicate | Condition |
+
+| P1 | Inventory is a list |
+| P2 | Inventory is non-empty |
+| P3(i) | Current asset is a dictionary |
+| P4(i) | Asset contains the category field |
+| P5(i) | Asset contains the value field |
+| P6(i) | Category is a string |
+| P7(i) | Category is non-empty after stripping whitespace |
+| P8(i) | Value is an integer or float |
+| P9(i) | Value is finite |
+| P10(i) | Value >= 0 |
+| P11(i) | Normalised category already exists in accumulated results |
+
+### Initial path constraint
+
+Let V(i) represent successful validation of asset i:
+
+V(i) = P3(i) ∧ P4(i) ∧ P5(i) ∧ P6(i) ∧ P7(i)
+       ∧ P8(i) ∧ P9(i) ∧ P10(i)
+
+PC1 = P1 ∧ P2 ∧ V(1) ∧ ¬P11(1)
+
+The initial execution processes one asset and creates
+a new category entry.
+
+The category total is 100.0 and the average is
+calculated as 100.0 / 1 = 100.0.
+
+### Concolic path exploration
+
+For readability, iteration indices are omitted for
+validation failures occurring during the first iteration.
+
+| ID | Constraint exploration | Resulting path constraint | Concrete input | Expected result |
+
+| CT1 | Initial execution | PC1 | Electronics, value 100 | Electronics: total 100.0, average 100.0 |
+| CT2 | Negate P1 | ¬P1 | "invalid" | None |
+| CT3 | Negate P2 | P1 ∧ ¬P2 | [] | {} |
+| CT4 | Negate P3 | P1 ∧ P2 ∧ ¬P3 | [100] | None |
+| CT5 | Negate P4 | P1 ∧ P2 ∧ P3 ∧ ¬P4 | [{"value": 100}] | None |
+| CT6 | Negate P5 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ ¬P5 | [{"category": "Electronics"}] | None |
+| CT7 | Negate P6 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ ¬P6 | Category 100, value 100 | None |
+| CT8 | Negate P7 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ ¬P7 | Category "", value 100 | None |
+| CT9 | Negate P8 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7 ∧ ¬P8 | Electronics, value "100" | None |
+| CT10 | Negate P9 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7 ∧ P8 ∧ ¬P9 | Electronics, value float("inf") | None |
+| CT11 | Negate P10 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7 ∧ P8 ∧ P9 ∧ ¬P10 | Electronics, value -100 | None |
+| CT12 | Extend loop; explore P11(2) | P1 ∧ P2 ∧ V(1) ∧ ¬P11(1) ∧ V(2) ∧ P11(2) | Electronics: 100, Electronics: 200 | Electronics: total 300.0, average 150.0 |
+| CT13 | Extend loop; explore distinct categories | P1 ∧ P2 ∧ V(1) ∧ ¬P11(1) ∧ V(2) ∧ ¬P11(2) | Electronics: 100, Furniture: 200 | Electronics: total/average 100.0; Furniture: total/average 200.0 |
+| CT14 | Negate P10 during third iteration | PC14 | Electronics: 100, Furniture: 200, Electronics: -50 | None |
+
+Successful results use the normalised lowercase category
+keys and the nested total and average dictionary structure.
+
+### CT14 - Later iteration constraint negation
+
+Concrete input:
+
+
+assets = [
+    {"category": "Electronics", "value": 100},
+    {"category": "Furniture", "value": 200},
+    {"category": "Electronics", "value": -50}
+]
+
+
+Resulting path constraint:
+
+PC14 = P1 ∧ P2
+       ∧ V(1) ∧ ¬P11(1)
+       ∧ V(2) ∧ ¬P11(2)
+       ∧ P3(3) ∧ P4(3) ∧ P5(3)
+       ∧ P6(3) ∧ P7(3) ∧ P8(3)
+       ∧ P9(3) ∧ ¬P10(3)
+
+| Iteration | Category | Value | Validation | Accumulated state |
+
+| 1 | electronics | 100 | Successful | Electronics: total 100, count 1 |
+| 2 | furniture | 200 | Successful | Electronics: total 100, count 1; Furniture: total 200, count 1 |
+| 3 | Electronics | -50 | Failed | Function returns None |
+
+The first two iterations follow successful validation
+paths. During the third iteration, the non-negative
+value condition is negated.
+
+The function terminates before accumulating the third
+asset or calculating the final category averages.
+
+Expected result: None.
+
+This explores a later validation failure after partial
+internal accumulation has already occurred.
+
+### Test case traceability
+
+| Concolic test | Original test |
+
+| CT1 | TC14 - test_single_integer_asset |
+| CT2 | TC1 - test_invalid_input_type |
+| CT3 | TC2 - test_empty_inventory |
+| CT4 | TC3 - test_not_a_dictionary |
+| CT5 | TC4 - test_missing_category |
+| CT6 | TC5 - test_missing_value |
+| CT7 | TC6 - test_invalid_category_type |
+| CT8 | TC7 - test_empty_category |
+| CT9 | TC10 - test_invalid_value_type |
+| CT10 | TC12 - test_infinite_value |
+| CT11 | TC9 - test_negative_value |
+| CT12 | TC17 - test_integer_same_category |
+| CT13 | TC18 - test_integer_distinct_categories |
+| CT14 | test_negate_condition_later_iteration (new concolic test) |
+
+### Evidence
+
+- Implementation: src/category_values.py
+- Concolic tests: test_calculate_category_values_concolic.py
+- Inherited tests: ../symbolic/test_calculate_category_values_symbolic.py
+- Original tests: ../../blackbox/category_partition/test_calculate_category_values_blackbox.py
+- Symbolic execution diagram: Appendix A.8
+- Technique: Manual concolic path exploration.
+
+The concolic test class inherits thirteen selected
+symbolic execution tests and introduces one additional
+test targeting validation failure during a later
+loop iteration.
+
+The CT identifiers and initial execution designation
+are assigned retrospectively for documentation purposes.
+
+
+
+## 2. Calculate Location Values (calculate_location_values)
+
+### Initial concrete execution
+
+Input:
+
+
+assets = [
+    {"location": "Office A", "value": 100}
+]
+
+
+Expected result:
+
+
+{"office a": 100.0}
+
+
+### Symbolic predicates
+
+| Predicate | Condition |
+
+| P1 | Inventory is a list |
+| P2 | Inventory is non-empty |
+| P3(i) | Current asset is a dictionary |
+| P4(i) | Asset contains the location field |
+| P5(i) | Asset contains the value field |
+| P6(i) | Location is a string |
+| P7(i) | Location is non-empty after stripping whitespace |
+| P8(i) | Value is an integer or float |
+| P9(i) | Value is finite |
+| P10(i) | Value >= 0 |
+| P11(i) | Normalised location already exists in accumulated results |
+
+### Initial path constraint
+
+Let V(i) represent successful validation of asset i:
+
+V(i) = P3(i) ∧ P4(i) ∧ P5(i) ∧ P6(i) ∧ P7(i)
+       ∧ P8(i) ∧ P9(i) ∧ P10(i)
+
+PC1 = P1 ∧ P2 ∧ V(1) ∧ ¬P11(1)
+
+The initial execution processes one asset and creates
+a new location entry.
+
+The location is normalised to "office a" and its
+accumulated value becomes 100.0.
+
+### Concolic path exploration
+
+Iteration indices are omitted for validation failures
+occurring during the first iteration.
+
+| ID | Constraint exploration | Resulting path constraint | Concrete input | Expected result |
+
+| CT1 | Initial execution | PC1 | Office A, value 100 | {"office a": 100.0} |
+| CT2 | Negate P1 | ¬P1 | "invalid" | None |
+| CT3 | Negate P2 | P1 ∧ ¬P2 | [] | {} |
+| CT4 | Negate P3 | P1 ∧ P2 ∧ ¬P3 | [100] | None |
+| CT5 | Negate P4 | P1 ∧ P2 ∧ P3 ∧ ¬P4 | [{"value": 100}] | None |
+| CT6 | Negate P5 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ ¬P5 | [{"location": "Office A"}] | None |
+| CT7 | Negate P6 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ ¬P6 | Location 100, value 100 | None |
+| CT8 | Negate P7 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ ¬P7 | Location "", value 100 | None |
+| CT9 | Negate P8 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7 ∧ ¬P8 | Office A, value "100" | None |
+| CT10 | Negate P9 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7 ∧ P8 ∧ ¬P9 | Office A, value float("inf") | None |
+| CT11 | Negate P10 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7 ∧ P8 ∧ P9 ∧ ¬P10 | Office A, value -100 | None |
+| CT12 | Extend loop; explore P11(2) | P1 ∧ P2 ∧ V(1) ∧ ¬P11(1) ∧ V(2) ∧ P11(2) | Office A: 100, Office A: 200 | {"office a": 300.0} |
+| CT13 | Extend loop; explore distinct locations | P1 ∧ P2 ∧ V(1) ∧ ¬P11(1) ∧ V(2) ∧ ¬P11(2) | Office A: 100, Office B: 200 | {"office a": 100.0, "office b": 200.0} |
+| CT14 | Negate P10 during third iteration | PC14 | Office A: 100, Office B: 200, Office A: -50 | None |
+
+Successful executions return accumulated location totals
+using normalised lowercase keys and values rounded to
+two decimal places.
+
+### CT14 - Later iteration constraint negation
+
+Concrete input:
+
+
+assets = [
+    {"location": "Office A", "value": 100},
+    {"location": "Office B", "value": 200},
+    {"location": "Office A", "value": -50}
+]
+
+
+Resulting path constraint:
+
+PC14 = P1 ∧ P2
+       ∧ V(1) ∧ ¬P11(1)
+       ∧ V(2) ∧ ¬P11(2)
+       ∧ P3(3) ∧ P4(3) ∧ P5(3)
+       ∧ P6(3) ∧ P7(3) ∧ P8(3)
+       ∧ P9(3) ∧ ¬P10(3)
+
+| Iteration | Location | Value | Validation | Accumulated state |
+
+| 1 | office a | 100 | Successful | {"office a": 100.0} |
+| 2 | office b | 200 | Successful | {"office a": 100.0, "office b": 200.0} |
+| 3 | Office A | -50 | Failed | Function returns None |
+
+The first two iterations successfully validate and
+accumulate asset values.
+
+During the third iteration, the non-negative value
+condition is negated, causing immediate termination.
+
+The function does not accumulate the invalid value
+or return partially calculated location totals.
+
+Expected result: None.
+
+### Test case traceability
+
+| Concolic test | Original test |
+
+| CT1 | TC14 - test_single_integer_asset |
+| CT2 | TC1 - test_invalid_input_type |
+| CT3 | TC2 - test_empty_inventory |
+| CT4 | TC3 - test_not_a_dictionary |
+| CT5 | TC4 - test_missing_location |
+| CT6 | TC5 - test_missing_value |
+| CT7 | TC6 - test_invalid_location_type |
+| CT8 | TC7 - test_empty_location |
+| CT9 | TC10 - test_invalid_value_type |
+| CT10 | TC12 - test_infinite_value |
+| CT11 | TC9 - test_negative_value |
+| CT12 | TC17 - test_integer_same_location |
+| CT13 | TC18 - test_integer_distinct_locations |
+| CT14 | test_negate_condition_later_iteration (new concolic test) |
+
+### Evidence
+
+- Implementation: src/location_values.py
+- Concolic tests: test_calculate_location_values_concolic.py
+- Inherited tests: ../symbolic/test_calculate_location_values_symbolic.py
+- Original tests: ../../blackbox/category_partition/test_calculate_location_values_blackbox.py
+- Symbolic execution diagram: Appendix A.9
+- Technique: Manual concolic path exploration.
+
+The concolic test class inherits thirteen selected
+symbolic execution tests and introduces one additional
+test targeting validation failure during a later
+loop iteration.
+
+The CT identifiers and initial execution designation
+are assigned retrospectively for documentation purposes.
+
+The path constraints abstract loop termination and
+the final rounding loop for readability.
+
+
+
+## 3. Calculate Replacement Budget (calculate_replacement_budget)
+
+### Initial concrete execution
+
+
+assets = [
+    {"asset_id": 1, "value": 100},
+    {"asset_id": 2, "value": 200}
+]
+
+asset_ids = [1, 2]
+contingency_percentage = 10
+
+
+Expected result:
+
+
+{
+    "replacement_count": 2,
+    "base_cost": 300.0,
+    "contingency_cost": 30.0,
+    "total_budget": 330.0
+}
+
+
+The concolic test explicitly asserts that total_budget
+equals 330.0.
+
+### Symbolic predicates
+
+| Predicate | Condition |
+
+| P1 | Inventory is a list |
+| P2 | Selected asset IDs are a list |
+| P3 | Contingency percentage is an integer or float |
+| P4 | Contingency percentage >= 0 |
+| P5 | Contingency percentage <= 100 |
+| P6(i) | Selected ID is an integer |
+| P7(i) | Selected ID > 0 |
+| P8(i) | Selected ID has not previously been encountered |
+| P9(i) | Inventory asset is a dictionary |
+| P10(i) | Inventory asset contains asset_id |
+| P11(i) | Inventory asset contains value |
+| P12(i) | Inventory asset ID is an integer |
+| P13(i) | Inventory asset ID > 0 |
+| P14(i) | Inventory asset ID is unique |
+| P15(i) | Asset value is an integer or float |
+| P16(i) | Asset value can be checked for finiteness without overflow |
+| P17(i) | Asset value is finite |
+| P18(i) | Asset value >= 0 |
+| P19(i) | Selected ID exists in asset_lookup |
+| P20 | Calculated total budget is finite |
+
+### Initial path constraint
+
+Let H represent successful initial input validation:
+
+H = P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5
+
+Let S(i) represent successful selected ID validation:
+
+S(i) = P6(i) ∧ P7(i) ∧ P8(i)
+
+Let V(i) represent successful inventory asset validation:
+
+V(i) = P9(i) ∧ P10(i) ∧ P11(i)
+       ∧ P12(i) ∧ P13(i) ∧ P14(i)
+       ∧ P15(i) ∧ P16(i) ∧ P17(i) ∧ P18(i)
+
+Let Q represent successful validation of both selected IDs:
+
+Q = H ∧ S(1) ∧ S(2)
+
+Let R represent successful validation of both inventory assets:
+
+R = Q ∧ V(1) ∧ V(2)
+
+Initial path constraint:
+
+PC1 = R ∧ P19(1) ∧ P19(2) ∧ P20
+
+All three processing loops execute twice during the
+initial concrete execution.
+
+Base cost = 100 + 200 = 300.0
+
+Contingency cost = 300 × (10 / 100) = 30.0
+
+Total budget = 300 + 30 = 330.0
+
+### Concolic path exploration
+
+Unless otherwise specified, all executions retain the
+initial inventory, selected IDs and contingency percentage.
+
+Let B(x) represent an asserted total_budget of x.
+
+| ID | Constraint exploration | Resulting path constraint | Concrete input/state | Expected result |
+
+| CT1 | Initial execution | PC1 | Initial valid input | B(330.0) |
+| CT2 | Negate P1 | ¬P1 | Inventory = None | None |
+| CT3 | Negate P2 | P1 ∧ ¬P2 | Selected IDs = "1" | None |
+| CT4 | Negate P3 | P1 ∧ P2 ∧ ¬P3 | Contingency = "10" | None |
+| CT5 | Negate P4 | P1 ∧ P2 ∧ P3 ∧ ¬P4 | Contingency = -1 | None |
+| CT6 | Negate P5 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ ¬P5 | Contingency = 101 | None |
+| CT7 | Negate P6(2) | H ∧ S(1) ∧ ¬P6(2) | Selected IDs = [1, "2"] | None |
+| CT8 | Negate P7(2) | H ∧ S(1) ∧ P6(2) ∧ ¬P7(2) | Selected IDs = [1, 0] | None |
+| CT9 | Negate P8(2) | H ∧ S(1) ∧ P6(2) ∧ P7(2) ∧ ¬P8(2) | Selected IDs = [1, 1] | None |
+| CT10 | Negate P9(2) | Q ∧ V(1) ∧ ¬P9(2) | Second inventory asset = None | None |
+| CT11 | Negate P11(2) | Q ∧ V(1) ∧ P9(2) ∧ P10(2) ∧ ¬P11(2) | Remove value from second asset | None |
+| CT12 | Negate P14(2) | PC12 | Second inventory asset ID = 1 | None |
+| CT13 | Negate P18(2) | PC13 | Second inventory asset value = -200 | None |
+| CT14 | Negate P17(2) | PC14 | Second inventory asset value = float("inf") | None |
+| CT15 | Negate P19(2) | R ∧ P19(1) ∧ ¬P19(2) | Selected IDs = [1, 99] | None |
+| CT16 | Explore zero loop iterations | H ∧ V(1) ∧ V(2) ∧ P20 | Selected IDs = [] | B(0.0) |
+| CT17 | Lower valid boundary | PC1 ∧ contingency = 0 | Contingency = 0 | B(300.0) |
+| CT18 | Upper valid boundary | PC1 ∧ contingency = 100 | Contingency = 100 | B(600.0) |
+
+### Expanded path constraints
+
+CT12 - Duplicate inventory identifier:
+
+PC12 = Q ∧ V(1)
+       ∧ P9(2) ∧ P10(2) ∧ P11(2)
+       ∧ P12(2) ∧ P13(2) ∧ ¬P14(2)
+
+CT13 - Negative inventory value:
+
+PC13 = Q ∧ V(1)
+       ∧ P9(2) ∧ P10(2) ∧ P11(2)
+       ∧ P12(2) ∧ P13(2) ∧ P14(2)
+       ∧ P15(2) ∧ P16(2) ∧ P17(2)
+       ∧ ¬P18(2)
+
+CT14 - Non-finite inventory value:
+
+PC14 = Q ∧ V(1)
+       ∧ P9(2) ∧ P10(2) ∧ P11(2)
+       ∧ P12(2) ∧ P13(2) ∧ P14(2)
+       ∧ P15(2) ∧ P16(2) ∧ ¬P17(2)
+
+The non-negative condition is not evaluated in CT14
+because the finite-value condition fails first.
+
+### Later iteration exploration
+
+CT7-CT9 preserve successful validation of the first
+selected ID before negating a condition during the
+second iteration.
+
+CT10-CT14 preserve successful validation of the first
+inventory asset before targeting a validation failure
+in the second inventory record.
+
+CT15 explores a failure during the budget accumulation
+loop after both selected IDs and both inventory assets
+have successfully passed their respective validations.
+
+| Iteration | Selected ID | Exists in lookup | Base cost |
+
+| 1 | 1 | True | 100.0 |
+| 2 | 99 | False | Function returns None |
+
+This verifies that a missing selected asset causes
+the function to reject the calculation rather than
+returning a partially calculated budget.
+
+### Empty selection and boundary exploration
+
+CT16 executes zero iterations of the selected ID
+validation and budget accumulation loops. Inventory
+validation still executes twice.
+
+CT17 and CT18 explore the lower and upper valid
+contingency boundaries without negating the successful
+validation conditions.
+
+| ID | Selected IDs | Contingency | Expected base | Expected contingency cost | Asserted total |
+
+| CT1 | [1, 2] | 10% | 300.0 | 30.0 | 330.0 |
+| CT16 | [] | 10% | 0.0 | 0.0 | 0.0 |
+| CT17 | [1, 2] | 0% | 300.0 | 0.0 | 300.0 |
+| CT18 | [1, 2] | 100% | 300.0 | 300.0 | 600.0 |
+
+Only the total_budget field is explicitly asserted
+by these successful concolic tests.
+
+### Test case traceability
+
+| ID | Concolic test method |
+
+| CT1 | test_initial_valid_path |
+| CT2 | test_invalid_inventory |
+| CT3 | test_invalid_selection |
+| CT4 | test_invalid_contingency_type |
+| CT5 | test_negative_contingency |
+| CT6 | test_excessive_contingency |
+| CT7 | test_invalid_selected_id |
+| CT8 | test_non_positive_id |
+| CT9 | test_duplicate_selection |
+| CT10 | test_invalid_inventory_record |
+| CT11 | test_missing_value |
+| CT12 | test_duplicate_inventory_id |
+| CT13 | test_negative_value |
+| CT14 | test_infinite_value |
+| CT15 | test_missing_selected_asset |
+| CT16 | test_empty_selection |
+| CT17 | test_zero_contingency |
+| CT18 | test_maximum_contingency |
+
+### Evidence
+
+- Implementation: src/replacement_budget.py
+- Concolic tests: test_calculate_replacement_budget_concolic.py
+- Related symbolic tests: ../symbolic/test_calculate_replacement_budget_symbolic.py
+- Symbolic execution diagram: Appendix A.10
+- Technique: Manual concolic path exploration.
+
+Unlike the category and location value suites, these
+eighteen concolic tests are independently implemented
+rather than inherited from the symbolic test class.
+
+The tests manually modify concrete inputs to explore
+alternative validation conditions, later loop failures
+and valid boundary values.
+
+The path constraints are reconstructed retrospectively.
+Loop termination conditions are abstracted for readability.
+No automated constraint solver was employed.

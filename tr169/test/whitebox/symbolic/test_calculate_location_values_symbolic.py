@@ -13,18 +13,18 @@ class TestCalculateLocationValuesSymbolic(LocationValuesTests):
     test_single_float_asset = None
     test_single_zero_asset = None
 
-    test_integer_repeated_categories = None
+    test_integer_repeated_locations = None
     test_integer_mixed_capitalisation = None
     test_integer_location_whitespace = None
 
     test_float_same_location = None
-    test_float_distinct_categories = None
-    test_float_repeated_categories = None
+    test_float_distinct_locations = None
+    test_float_repeated_location = None
     test_float_mixed_capitalisation = None
     test_float_location_whitespace = None
 
     test_zero_same_location = None
-    test_zero_distinct_categories = None
-    test_zero_repeated_categories = None
+    test_zero_distinct_locations = None
+    test_zero_repeated_locations = None
     test_zero_mixed_capitalisation = None
     test_zero_location_whitespace = None
