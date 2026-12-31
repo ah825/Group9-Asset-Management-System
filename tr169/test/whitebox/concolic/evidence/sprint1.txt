@@ -1,0 +1,310 @@
+
+## 1. Initialise Storage (init_storage)
+
+### Initial concrete execution
+
+The initial execution uses a temporary directory containing no
+storage file
+
+- Input: Path(temp) / "assets.json"
+- Parent directory: Exists
+- Storage file: Does not exist
+- Expected result: True
+- Expected state: Storage file created
+
+### Symbolic predicates
+
+| Predicate | Condition |
+| P1 | file_path is None |
+| P2 | Parent directory creation succeeds |
+| P3 | Exclusive file creation and writing succeed |
+| P4 | FileExistsError is raised |
+| P5 | Existing storage path is a regular file |
+
+### Initial path constraint
+
+PC1 = ¬P1 ∧ P2 ∧ P3
+
+### Concolic path exploration
+
+| ID | Constraint exploration | Resulting path constraint | Concrete input/state | Expected result |
+
+| CT1 | Initial execution | ¬P1 ∧ P2 ∧ P3 | Existing parent directory, missing assets.json | True; file created |
+| CT2 | Negate P3, explore FileExistsError | ¬P1 ∧ P2 ∧ ¬P3 ∧ P4 ∧ P5 | Existing assets.json containing {"assets": []} | True; contents unchanged |
+| CT3 | Negate P5 from CT2 | ¬P1 ∧ P2 ∧ ¬P3 ∧ P4 ∧ ¬P5 | Directory named assets.json | False |
+| CT4 | Negate P2 from CT1 | ¬P1 ∧ ¬P2 ∧ P4 ∧ ¬P5 | Regular file named data blocks creation of data/assets.json | False |
+
+### Test case traceability
+
+| Concolic test | Original category partition test |
+
+| CT1 - test_initial_execution | TC2 - test_missing_file |
+| CT2 - test_existing_file | TC3 - test_existing_file |
+| CT3 - test_directory_path | TC8 - test_storage_path_directory |
+| CT4 - test_filesystem_error | TC6 - test_directory_creation_failure |
+
+
+### Evidence
+
+- Implementation: src/storage.py
+- Concolic tests: test_init_storage_concolic.py
+- Original tests: ../../blackbox/category_partition/test_storage_blackbox.py
+- Symbolic execution diagram: Appendix A.1
+- Technique: Manual concolic path exploration using existing concrete tests.
+
+
+
+## 2. Save Asset (save_asset)
+
+### Initial concrete execution
+
+The initial execution saves a valid asset into an empty storage file.
+
+Input asset:
+
+
+asset = {
+    "asset_id": 1,
+    "name": "Dell Laptop",
+    "category": "Electronics",
+    "value": 750,
+    "status": "Available",
+    "location": "Office"
+}
+
+
+- File path: Path(temp) / "assets.json"
+- Initial storage: {"assets": []}
+- Expected result: True
+- Expected state: Storage contains the supplied asset.
+
+### Symbolic predicates
+
+| Predicate | Condition |
+
+| P1 | Asset is a dictionary |
+| P2 | All required fields are present |
+| P3 | file_path is None |
+| P4 | Storage file is successfully opened |
+| P5 | Storage contains valid JSON |
+| P6 | JSON root is a dictionary |
+| P7 | Assets collection is a list |
+| P8 | No existing asset has the supplied ID |
+| P9 | Temporary file creation and writing succeed |
+| P10 | Atomic file replacement succeeds |
+
+### Initial path constraint
+
+PC1 = P1 ∧ P2 ∧ ¬P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7 ∧ P8 ∧ P9 ∧ P10
+
+The duplicate detection loop executes zero iterations because
+the initial storage contains no assets.
+
+### Concolic path exploration
+
+| ID | Constraint exploration | Resulting path constraint | Concrete input/state | Expected result |
+
+| CT5 | Initial execution | PC1 | Dell Laptop, ID 1, value 750, empty storage | True; asset saved |
+| CT6 | Negate P10 | P1 ∧ P2 ∧ ¬P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7 ∧ P8 ∧ P9 ∧ ¬P10 | Mouse, ID 4, value 25; os.replace raises OSError | False |
+| CT7 | Negate P8 | P1 ∧ P2 ∧ ¬P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7 ∧ ¬P8 | Existing Dell Laptop, ID 1; new HP Laptop, ID 1 | False; original asset unchanged |
+| CT8 | Negate P5 | P1 ∧ P2 ∧ ¬P3 ∧ P4 ∧ ¬P5 | Monitor, ID 3, value 200; storage contains {invalid_json} | False; file contents unchanged |
+| CT9 | Negate P2 | P1 ∧ ¬P2 | Dell Laptop, ID 1, missing location field | False; storage remains empty |
+| CT10 | Negate P1 | ¬P1 | Asset supplied as string "Dell Laptop" | False; storage remains empty |
+
+All dictionary inputs use category Electronics, status Available
+and location Office, except CT9 where location is omitted.
+
+CT7 changes the storage from an empty list to a list containing
+one asset. The duplicate detection loop executes once and
+identifies the matching asset ID.
+
+### Test case traceability
+
+| Concolic test | Original category partition test |
+
+| CT5 - test_initial_execution | TC7 - test_valid_asset |
+| CT6 - test_write_failure | TC6 - test_filesystem_error |
+| CT7 - test_duplicate | TC3 - test_duplicate_assets |
+| CT8 - test_invalid_storage | TC5 - test_invalid_json |
+| CT9 - test_missing_fields | TC1 - test_missing_required_fields |
+| CT10 - test_invalid_type | TC2 - test_not_a_dict |
+
+### Evidence
+
+- Implementation: src/storage.py
+- Concolic tests: test_save_asset_concolic.py
+- Original tests: ../../blackbox/category_partition/test_save_asset_blackbox.py
+- Symbolic execution diagram: Appendix A.2
+- Technique: Manual concolic path exploration using existing concrete tests.
+
+
+
+
+## 3. Validate Asset (validate_asset)
+
+### Initial concrete execution
+
+Input asset:
+
+asset = {
+    "asset_id": 1,
+    "name": "Dell Laptop",
+    "category": "Electronics",
+    "value": 750,
+    "status": "Available",
+    "location": "Office"
+}
+
+
+Expected result: (True, None)
+
+### Symbolic predicates
+
+| Predicate | Condition |
+
+| P1 | Asset is a dictionary |
+| P2 | All required fields are present |
+| P3 | Asset ID is an integer |
+| P4 | Asset ID > 0 |
+| P5 | Asset value is an integer or float |
+| P6 | Asset value is finite |
+| P7 | Asset value >= 0 |
+| P8(f) | Text field f is a string |
+| P9(f) | Text field f is non-empty after stripping whitespace |
+
+### Initial path constraint
+
+PC1 = P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7
+      ∧ ∀f(P8(f) ∧ P9(f))
+
+Where f represents name, category, status and location.
+
+The text validation loop executes four iterations during
+the initial successful execution.
+
+### Concolic path exploration
+
+Let V = P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ P7.
+
+Let E = (False, "Invalid asset input").
+
+| ID | Constraint exploration | Resulting path constraint | Concrete input | Expected result |
+|---|---|---|---|---|
+| CT11 | Initial execution | PC1 | Valid Dell Laptop, ID 1, value 750 | (True, None) |
+| CT12 | Negate P9(name) | V ∧ P8(name) ∧ ¬P9(name) | ID 6, name = "" or "   " | E |
+| CT13 | Negate P7 | P1 ∧ P2 ∧ P3 ∧ P4 ∧ P5 ∧ P6 ∧ ¬P7 | ID 3, value = -100 or -50.5 | E |
+| CT14 | Negate P4 | P1 ∧ P2 ∧ P3 ∧ ¬P4 | Asset ID = 0 or -5 | E |
+| CT15 | Negate P2 | P1 ∧ ¬P2 | HP Laptop, ID 2, value 650, missing location | E |
+| CT16 | Negate P1 | ¬P1 | Asset supplied as string "Dell Laptop" | E |
+
+Unless otherwise specified, dictionary inputs retain the
+valid fields from the initial concrete execution.
+
+CT12 terminates during the first iteration of the text
+validation loop because the name field is invalid.
+
+CT12, CT13 and CT14 each execute two concrete input
+variations to explore the same targeted condition.
+
+### Test case traceability
+
+| Concolic test | Original category partition test |
+
+| CT11 - test_initial_execution | TC10 - test_valid_asset |
+| CT12 - test_invalid_text | TC8 - test_empty_text_fields |
+| CT13 - test_invalid_value | TC5 - test_negative_asset_value |
+| CT14 - test_invalid_id | TC3 - test_zero_or_negative_asset_id |
+| CT15 - test_missing_fields | TC1 - test_missing_required_fields |
+| CT16 - test_invalid_type | TC2 - test_not_a_dictionary |
+
+### Evidence
+
+- Implementation: src/storage.py
+- Concolic tests: test_validate_asset_concolic.py
+- Original tests: ../../blackbox/category_partition/test_add_asset_blackbox.py
+- Symbolic execution diagram: Appendix A.3
+- Technique: Manual concolic path exploration using existing concrete tests.
+
+
+
+
+## 4. Add Asset (add_asset)
+
+### Initial concrete execution
+
+Simulated user inputs:
+
+
+user_inputs = [
+    "10",
+    "Dell Laptop",
+    "Electronics",
+    "750",
+    "Available",
+    "Office"
+]
+
+
+The input function is mocked to supply these values.
+The save_asset function is mocked to return True.
+
+Expected result: True
+
+Expected asset passed to save_asset:
+
+
+{
+    "asset_id": 10,
+    "name": "Dell Laptop",
+    "category": "Electronics",
+    "value": 750.0,
+    "status": "Available",
+    "location": "Office"
+}
+
+
+### Symbolic predicates
+
+| Predicate | Condition |
+
+| P1 | Asset ID successfully converts to an integer |
+| P2 | Asset value successfully converts to a float |
+| P3 | Asset passes validation |
+| P4 | save_asset returns True |
+
+### Initial path constraint
+
+PC1 = P1 ∧ P2 ∧ P3 ∧ P4
+
+### Concolic path exploration
+
+| ID | Constraint exploration | Resulting path constraint | Concrete input/state | Expected result |
+
+| CT17 | Initial execution | P1 ∧ P2 ∧ P3 ∧ P4 | ID "10", Dell Laptop, value "750"; save returns True | True; save called once with expected asset |
+| CT18 | Negate P4 | P1 ∧ P2 ∧ P3 ∧ ¬P4 | ID "12", Dell Monitor, value "200"; save returns False | False; save called once |
+| CT19 | Negate P3 | P1 ∧ P2 ∧ ¬P3 | ID "11", HP Laptop, value "-100" | False; save not called |
+| CT20 | Negate P1 | ¬P1 | ID "abc", Dell Laptop, value "750" | False; save not called |
+
+All four executions use Electronics as the category,
+Available as the status and Office as the location.
+
+Mocking isolates user interaction and storage behaviour,
+allowing alternative execution paths to be explored without
+modifying persistent asset records.
+
+### Test case traceability
+
+| Concolic test | Original category partition test |
+
+| CT17 - test_initial_execution | TC11 - test_add_asset_valid_input |
+| CT18 - test_save_failure | TC14 - test_add_asset_save_failure |
+| CT19 - test_validation_failure | TC13 - test_add_asset_validation_failure |
+| CT20 - test_numeric_failure | TC12 - test_add_asset_invalid_numeric_input |
+
+### Evidence
+
+- Implementation: src/storage.py
+- Concolic tests: test_add_asset_concolic.py
+- Original tests: ../../blackbox/category_partition/test_add_asset_blackbox.py
+- Symbolic execution diagram: Appendix A.4
+- Technique: Manual concolic path exploration using existing concrete tests.
