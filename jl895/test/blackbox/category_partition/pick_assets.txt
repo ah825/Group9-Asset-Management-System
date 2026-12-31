@@ -1,0 +1,44 @@
+# Function: pick_assets(count, location=None, file_path=None)
+
+Number to Pick:
+    Fewer than the assets available.
+    Same as the assets available.
+    More than the assets available.
+    One.[single]
+    Zero.[error]
+    Negative.[error]
+    Decimal number.[error]
+    Not a number.[error]
+
+Location:
+    Not given (all locations).
+    Matches some assets.
+    Different capitals and spaces.[single]
+    No assets match.[single]
+    Blank.[error]
+    Not a string.[error]
+
+Storage File:
+    Given path exists.[property FileExists]
+    Default path (not given).[single]
+    Missing.[error]
+    Path is a directory.[error]
+    Path is not text or a Path.[error]
+
+File Content:
+    Valid assets list.[if FileExists]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    Not UTF-8 text.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+Asset Records:
+    All valid.[if FileExists]
+    Some are retired.[single]
+    All are retired.[single]
+    Retired has different capitals and spaces.[single]
+    Status is missing.[single]
+    Location is not a string.[single]
+    Record is not a dictionary.[single]
