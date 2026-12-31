@@ -84,7 +84,7 @@ class TestExportAssetsLoop(unittest.TestCase):
     def test_l4_name_n_passes(self):
         self.check_name("a" * N)
 
-    # L5, n passes, it stops at the first character
+    # L5, 1 pass, it stops at the first character
     def test_l5_name_stops_on_first_pass(self):
         self.write_assets(1)
         self.assertIs(export_assets("?" + "a" * (N - 1), None, False, self.path), False)
