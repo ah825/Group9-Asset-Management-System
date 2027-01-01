@@ -1,0 +1,35 @@
+# Function: highest_lowest_assets_menu(file_path=None)
+
+Menu Choice:
+    Check all assets.
+    Check one category.[property One]
+    Enter to go back.[single]
+    Invalid option.[error]
+
+Category:
+    Matches some assets.[if One]
+    Different capitals and spaces.[if One][single]
+    No assets match.[if One][single]
+    Blank.[error]
+
+Highest Value:
+    One asset.
+    Tied assets.
+
+Lowest Value:
+    One asset.
+    Tied assets.
+
+Checks Done:
+    One check.
+    More than one check.[single]
+
+Storage File:
+    Valid file.[property FileOk]
+    Default path (not given).[single]
+    Missing or broken.[error]
+
+Assets:
+    Some assets.[if FileOk]
+    No assets with a valid value.[single]
+    Missing fields.[single]

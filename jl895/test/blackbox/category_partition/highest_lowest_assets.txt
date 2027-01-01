@@ -1,0 +1,44 @@
+# Function: highest_lowest_assets(category=None, file_path=None)
+
+Category:
+    Not given.
+    Matches some assets.
+    Different capitals and spaces.[single]
+    No assets match.[single]
+    Blank.[error]
+    Not a string.[error]
+
+Storage File:
+    Given path exists.[property FileExists]
+    Default path (not given).[single]
+    Missing.[error]
+    Path is a directory.[error]
+    Path is not text or a Path.[error]
+
+File Content:
+    More than one asset.[if FileExists]
+    One asset.[if FileExists][single]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    Not UTF-8 text.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+Asset Records:
+    All valid.[if FileExists]
+    Record is not a dictionary.[single]
+    Category is not a string.[single]
+    Value is zero.[single]
+    Value is missing.[single]
+    Value is not a number.[single]
+    Value is not finite.[single]
+    Value is negative.[single]
+
+Highest Value:
+    One asset.
+    Tied assets.
+
+Lowest Value:
+    One asset.
+    Tied assets.
