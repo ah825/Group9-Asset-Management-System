@@ -1,0 +1,1 @@
+[{"file": "main.py", "line_number": 27, "type": [], "col_offset": 17, "function": "run_feature", "parameter": "name"}, {"file": "main.py", "line_number": 27, "type": [], "col_offset": 23, "function": "run_feature", "parameter": "file_path"}, {"file": "main.py", "line_number": 27, "type": [], "col_offset": 5, "function": "run_feature"}]
