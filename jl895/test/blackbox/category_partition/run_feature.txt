@@ -1,0 +1,78 @@
+# Function: run_feature(name, file_path=None)
+
+Feature Name:
+    Edit an asset.[property OneAsset, Edit]
+    Remove an asset.[property OneAsset, Remove]
+    Convert an asset value.[property OneAsset, Convert]
+    Calculate insurance cost.[property OneAsset]
+    View assets by category.[property Category]
+    Standardise a status.[property Status]
+    Replacement budget.[property Budget]
+    Sort saved assets by id.
+    Find duplicate assets.
+    Find available ids.
+    Find unrecognised statuses.
+    Inventory report.
+    Total and average value.
+    Value by category.
+    Value by location.
+    Add an asset.[single]
+    Not a feature.[error]
+
+Asset Id Typed:
+    Matches an asset.[if OneAsset]
+    Extra spaces around it.[if OneAsset][single]
+    No asset has it.[error]
+    Blank.[error]
+
+New Details Typed:
+    All of them changed.[if Edit]
+    Some of them kept.[if Edit]
+    All of them kept.[if Edit][single]
+    Value is not a number.[error]
+    Value is negative.[error]
+
+Remove Answer:
+    Yes.[if Remove]
+    No.[if Remove]
+    Yes with capitals and spaces.[if Remove][single]
+    Blank.[if Remove][single]
+
+Currency Typed:
+    Recognised.[if Convert]
+    Different capitals and spaces.[if Convert][single]
+    Not recognised.[error]
+
+Category Typed:
+    Matches some assets.[if Category]
+    No assets match.[if Category][single]
+    Blank.[error]
+
+Status Typed:
+    Recognised.[if Status]
+    Different capitals and spaces.[if Status][single]
+    Not recognised.[error]
+
+Budget Ids Typed:
+    More than one.[if Budget]
+    Only one.[if Budget][single]
+    Not numbers.[error]
+    Repeated.[error]
+    No asset has one of them.[error]
+
+Contingency Percentage Typed:
+    A number.[if Budget]
+    Enter for none.[if Budget]
+    Over 100.[error]
+    Not a number.[error]
+
+Assets:
+    All valid.
+    None in the file.[single]
+    Details are missing.[error]
+
+Storage File:
+    Given path exists.
+    Default path (not given).[single]
+    Missing or broken.[error]
+    Path is not text or a Path.[error]
