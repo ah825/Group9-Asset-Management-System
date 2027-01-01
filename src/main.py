@@ -1,9 +1,121 @@
-from src.storage import init_storage
-from src.storage import init_storage, save_asset
-from src.storage import validate_asset
-from src.storage import add_asset
+from src.asset_status import standardise_status
+from src.available_ids import find_available_ids
+from src.category_values import calculate_category_values
+from src.compare_assets import compare_assets_menu
+from src.currency import convert_value
+from src.edit_asset import edit_asset
+from src.export_assets import export_assets_menu
+from src.filter_assets import filter_assets_menu
+from src.find_duplicates import find_duplicate_assets
+from src.highest_lowest_assets import highest_lowest_assets_menu
+from src.insurance import calculate_insurance_cost
+from src.inventory_report import generate_inventory_report
+from src.location_values import calculate_location_values
+from src.organise_categories import organise_categories
+from src.page_assets import page_assets_menu
+from src.pick_assets import pick_assets_menu
+from src.remove_asset import remove_asset
+from src.replacement_budget import calculate_replacement_budget
+from src.search_assets import search_assets_menu
+from src.sort_assets import sort_assets_by_id
+from src.storage import add_asset, init_storage
+from src.unrecognised_statuses import find_unrecognised_statuses
+from src.values import calculate_asset_values
+from src.view_all_assets import view_all_assets, view_all_assets_menu
 
-init_storage()
 
-add_asset()
+def run_feature(name, file_path=None):
+    # add_asset always saves to the real file because it has no file path
+    if name == "Add an asset":
+        return add_asset()
 
+    assets = view_all_assets(file_path=file_path)
+    if not isinstance(assets, list):
+        return False
+
+    # these features all work on one asset so it is found first
+    if name in ("Edit an asset", "Remove an asset", "Convert an asset value", "Calculate insurance cost"):
+        asset_id = input("Enter the asset id: ").strip()
+        asset = None
+        for record in assets:
+            if str(record.get("asset_id")) == asset_id:
+                asset = record
+                break
+        if asset is None:
+            return "No asset has that id"
+
+        if name == "Edit an asset":
+            changed = dict(asset)
+            for field in ("name", "category", "value", "status", "location"):
+                answer = input(f"Enter the {field} (or press Enter to keep {asset.get(field)}): ").strip()
+                if answer == "":
+                    continue
+                if field == "value":
+                    try:
+                        answer = float(answer)
+                    except ValueError:
+                        return False
+                changed[field] = answer
+            return edit_asset(changed, file_path)
+
+        if name == "Remove an asset":
+            answer = input(f"Are you sure you want to remove {asset.get('name')}? (y/n): ")
+            if answer.strip().lower() not in ("y", "yes"):
+                return "The asset was not removed"
+            return remove_asset(asset["asset_id"], file_path)
+
+        if name == "Convert an asset value":
+            return convert_value(asset.get("value"), input("Enter the currency (USD, EUR or JPY): "))
+
+        return calculate_insurance_cost(asset)
+
+    if name == "View assets by category":
+        return organise_categories(input("Enter the category: "), file_path)
+
+    if name == "Sort saved assets by id":
+        return sort_assets_by_id(file_path)
+
+    if name == "Standardise a status":
+        return standardise_status(input("Enter the status: "))
+
+    if name == "Find duplicate assets":
+        return [asset for group in find_duplicate_assets(file_path) for asset in group]
+
+    if name == "Find available ids":
+        return find_available_ids(file_path)
+
+    if name == "Find unrecognised statuses":
+        return find_unrecognised_statuses(file_path)
+
+    if name == "Inventory report":
+        report = generate_inventory_report(assets)
+        if report is None:
+            return False
+        return {"total assets": report[0], **report[1]}
+
+    if name == "Total and average value":
+        values = calculate_asset_values(assets)
+        if values is None:
+            return False
+        return {"total": f"{values[0]:,.2f}", "average": f"{values[1]:,.2f}"}
+
+    if name == "Value by category":
+        values = calculate_category_values(assets)
+        if values is None:
+            return False
+        return {category: f"total {value['total']:,.2f}, average {value['average']:,.2f}"
+                for category, value in values.items()}
+
+    if name == "Value by location":
+        return calculate_location_values(assets)
+
+    if name == "Replacement budget":
+        ids = input("Enter the asset ids, separated by commas: ")
+        percentage = input("Enter the contingency percentage (or press Enter for 0): ").strip()
+        try:
+            return calculate_replacement_budget(assets, [int(number) for number in ids.split(",")],
+                                                float(percentage or 0))
+        except ValueError:
+            return False
+
+    return False
