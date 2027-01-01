@@ -1,0 +1,49 @@
+# Function: export_assets(file_name, fields=None, replace=False, file_path=None)
+
+File Name:
+    Without the csv ending.
+    With the csv ending.[single]
+    Different capitals and spaces.[single]
+    Only spaces.[error]
+    Only the csv ending.[error]
+    Has a character that is not allowed.[error]
+    Not text.[error]
+
+Details Chosen:
+    Not given (all of them).
+    One.
+    Several in a different order.
+    Empty list.[error]
+    Not a list.[error]
+    Not one of the asset details.[error]
+    Same one twice.[error]
+
+Existing CSV File:
+    No file with the same name.
+    Exists and replace is True.
+    Exists and replace is False.[single]
+    Folder with the same name.[error]
+
+Storage File:
+    Given path exists.[property FileExists]
+    Default path (not given).[single]
+    Missing.[error]
+    Path is a directory.[error]
+    Path is not text or a Path.[error]
+
+File Content:
+    Valid assets list.[if FileExists]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    Not UTF-8 text.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+Asset Records:
+    All valid.[if FileExists]
+    Some are not dictionaries.[single]
+    None are dictionaries.[single]
+    Detail is missing.[single]
+    Detail is null.[single]
+    Commas and quotes and accents in the text.[single]

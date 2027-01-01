@@ -1,0 +1,38 @@
+# Function: export_assets_menu(file_path=None)
+
+File Name:
+    Valid name.
+    With the csv ending and extra spaces.[single]
+    Enter to go back.[single]
+    Only the csv ending.[error]
+    Has a character that is not allowed.[error]
+
+Details Chosen:
+    Enter for all of them.
+    Several from the list.
+    One from the list.[single]
+    Different capitals and spaces.[single]
+    Not in the list.[error]
+    Same one twice.[error]
+    Blank after a comma.[error]
+
+Existing CSV File:
+    No file with the same name.
+    Exists and is replaced.
+    Exists and yes is typed in full.[single]
+    Exists and is not replaced.[single]
+    Exists and the answer is blank.[single]
+    Folder with the same name.[error]
+
+Assets:
+    Some to export.
+    None to export.[single]
+
+Exports Done:
+    One export.
+    More than one export.[single]
+
+Storage File:
+    Valid file.
+    Default path (not given).[single]
+    Missing or broken.[error]
