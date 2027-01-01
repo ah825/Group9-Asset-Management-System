@@ -1,0 +1,36 @@
+#Category Partition Specification
+Function: calculate_insurance_cost(asset)
+
+#The asset passed in
+Asset Input:
+    Valid asset.[property Valid]
+    Not a dictionary.[error]
+    Missing a field.[error]
+    Invalid value (negative or text).[error]
+    Blank text field.[error]
+
+#Category of the asset (sets the rate)
+Category:
+    Electronics (5%).[if Valid]
+    Vehicles (8%).[if Valid]
+    Property (1%).[if Valid]
+    Any other category (3%).[if Valid]
+    Different spaces or capitals.[if Valid][single]
+
+#Status of the asset
+Status:
+    Available.[if Valid]
+    In Use.[if Valid]
+    In Repair (10% off).[if Valid]
+    Retired (not insured).[if Valid]
+    Different spaces or capitals.[if Valid][single]
+    Status that is not a standard one.[if Valid][single]
+
+#Value of the asset compared with the minimum charge
+Value:
+    Zero (no minimum charge).[if Valid]
+    Cost below the minimum charge.[if Valid]
+    Cost exactly the minimum charge.[if Valid]
+    Cost just above the minimum charge.[if Valid]
+    Normal value.[if Valid]
+    Very large value.[if Valid][single]
