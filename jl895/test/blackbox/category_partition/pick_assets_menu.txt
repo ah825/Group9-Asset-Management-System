@@ -1,0 +1,33 @@
+# Function: pick_assets_menu(file_path=None)
+
+Number to Pick:
+    Fewer than the assets available.
+    More than the assets available.
+    Same as the assets available.[single]
+    Extra spaces around it.[single]
+    Enter to go back.[single]
+    Zero.[error]
+    Negative.[error]
+    Decimal number.[error]
+    Not a number.[error]
+
+Location:
+    Enter for all locations.
+    One location.
+    Different capitals and spaces.[single]
+
+Assets:
+    Some to pick from.
+    None in the file.[single]
+    None in that location.[single]
+    Some are retired.[single]
+    Details are missing.[single]
+
+Picks Done:
+    One pick.
+    More than one pick.[single]
+
+Storage File:
+    Valid file.
+    Default path (not given).[single]
+    Missing or broken.[error]
