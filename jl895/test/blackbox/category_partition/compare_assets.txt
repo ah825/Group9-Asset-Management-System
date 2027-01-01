@@ -1,0 +1,52 @@
+# Function: compare_assets(first_id, second_id, file_path=None)
+
+Asset Ids:
+    Both exist.[property BothExist]
+    First does not exist.[single]
+    Second does not exist.[single]
+    Neither exists.[single]
+    Zero.[error]
+    Negative number.[error]
+    Not a whole number.[error]
+    True instead of a number.[error]
+    Both the same.[error]
+
+Storage File:
+    Given path exists.[property FileExists]
+    Default path (not given).[single]
+    Missing.[error]
+    Path is a directory.[error]
+    Path is not text or a Path.[error]
+
+File Content:
+    Valid assets list.[if FileExists]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    Not UTF-8 text.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+Asset Records:
+    All valid.[if FileExists]
+    Record is not a dictionary.[single]
+    Asset id is not a whole number.[single]
+    Two records have the same id.[single]
+
+Text Details:
+    All the same.[if BothExist]
+    All different.[if BothExist]
+    Some are different.[single]
+    Different capitals and spaces.[single]
+    Missing from one asset.[single]
+    Missing from both assets.[single]
+
+Values:
+    Both the same.[if BothExist]
+    First is higher.[if BothExist]
+    Second is higher.[if BothExist]
+    Zero.[single]
+    Missing.[single]
+    Not a number.[single]
+    Not finite.[single]
+    Negative.[single]
