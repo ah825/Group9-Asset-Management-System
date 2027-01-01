@@ -61,7 +61,7 @@ class TestRunFeatureCondition(unittest.TestCase):
 
     # C2 -> False, C3 name in the four features -> True, C4 id matches -> False then True, C5 asset is None -> False
     def test_c3_c4_c5_asset_found(self):
-        self.check("Calculate insurance cost", ["1"], 10.0)
+        self.check("Calculate insurance cost", ["3"], 40.0)
 
     # C4 id matches -> False for every asset, C5 asset is None -> True
     def test_c5_asset_not_found_true(self):
