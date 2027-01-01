@@ -1,0 +1,46 @@
+# Function: main_menu(file_path=None)
+
+Menu Choice:
+    Feature with its own menu.
+    Feature without its own menu.[property Result]
+    Exit.[property Exit]
+    Extra spaces around it.[single]
+    Blank.[error]
+    Not a number.[error]
+    Decimal number.[error]
+    Negative.[error]
+    After the last feature.[error]
+
+Exit Answer:
+    Yes.[if Exit]
+    No.[if Exit]
+    Yes with capitals and spaces.[if Exit][single]
+    Blank.[if Exit][single]
+
+Result Shown:
+    Done.[if Result]
+    A message.[if Result]
+    A number.[if Result]
+    A list of assets.[if Result]
+    A list of ids.[if Result]
+    Names with values.[if Result]
+    Zero.[if Result][single]
+    Nothing to show.[if Result][single]
+    Assets with details missing.[if Result][single]
+    Unable to do it.[error]
+
+Features Opened:
+    One.
+    More than one.[single]
+    Every one of them.[single]
+
+Feature Fails:
+    No.
+    Feature with its own menu fails.[error]
+    Feature without its own menu fails.[error]
+
+Storage File:
+    Already exists.
+    Does not exist yet.[single]
+    Default path (not given).[single]
+    Cannot be set up.[error]
