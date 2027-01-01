@@ -1,0 +1,43 @@
+# Function: page_assets(page, page_size, file_path=None)
+
+Page:
+    First.
+    Middle.
+    Last.
+    After the last page.[single]
+    Zero.[error]
+    Negative.[error]
+    Decimal number.[error]
+    Not a number.[error]
+
+Page Size:
+    Every page is full.
+    Last page is not full.
+    One.[single]
+    Same as the number of assets.[single]
+    More than the number of assets.[single]
+    Zero.[error]
+    Negative.[error]
+    Decimal number.[error]
+    Not a number.[error]
+
+Storage File:
+    Given path exists.[property FileExists]
+    Default path (not given).[single]
+    Missing.[error]
+    Path is a directory.[error]
+    Path is not text or a Path.[error]
+
+File Content:
+    Valid assets list.[if FileExists]
+    Empty assets list.[if FileExists][single]
+    Invalid JSON.[error]
+    Not UTF-8 text.[error]
+    JSON is not an object.[error]
+    Missing assets key.[error]
+    Assets is not a list.[error]
+
+Asset Records:
+    All valid.[if FileExists]
+    Some are not dictionaries.[single]
+    None are dictionaries.[single]
